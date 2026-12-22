@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="ur"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#065f46">
+<link rel="manifest" href="ulama-jobs-rishte.webmanifest">
+<link rel="icon" href="ulama-jobs-rishte-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Ulama Jobs &amp; Rishte</title>
+<style>
+@font-face{font-family:'Jameel';src:url('Jameel-Noori-Nastaleeq-Regular.ttf'),url('https://cdn.jsdelivr.net/gh/nicehash/nicehash@master/Jameel-Noori-Nastaleeq-Regular.ttf');}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#F2F7F4;--paper:#fff;--ink:#0E2420;--ink2:#3E5A53;--mut:#7E948C;--line:#DCEAE2;--line2:#E8F2EC;--gold:#C9A227;--gold2:#F2CE6B;--goldsoft:#BFE0CF;--accent:#0B6B4F;--accent2:#12A37C;--deep:#073B2E;--red:#B3261E;--hdrgrad:linear-gradient(135deg,#073B2E 0%,#0B6B4F 55%,#12A37C 100%);--herograd:linear-gradient(140deg,#0B4D38,#0E7A5C 60%,#12A37C);--accentgrad:linear-gradient(135deg,#0B6B4F,#12A37C);--goldgrad:linear-gradient(135deg,#F2CE6B,#C9A227);--tabbar-h:calc(88px + env(safe-area-inset-bottom,0px));--shadow:0 8px 22px rgba(7,59,46,.07);--shadow2:0 16px 34px rgba(7,59,46,.14)}
+html,body{overflow-x:clip}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);max-width:480px;margin:0 auto;min-height:100vh;-webkit-font-smoothing:antialiased}
+body.ur{font-family:'Jameel','Segoe UI',serif}
+.ur-t{font-family:'Jameel',serif}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;transition:transform .12s ease}
+button:active{transform:scale(.98)}
+input,textarea,select{font-family:inherit;font-size:15px;width:100%;max-width:100%;min-width:0;padding:13px 14px;border:1.5px solid var(--line);border-radius:13px;background:#fdfcfa;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid rgba(18,163,124,.35);outline-offset:1px;border-color:var(--accent)}
+textarea{min-height:76px;resize:vertical}
+label.fl{display:block;font-size:12.5px;font-weight:800;color:var(--accent);margin:13px 0 6px;letter-spacing:.2px}
+body.ur label.fl{font-size:15px;line-height:1.8}
+label.fl .req{color:var(--red)}
+.hint{font-size:11.5px;color:var(--mut);margin-top:3px;line-height:1.55}
+.ic{display:inline-flex;flex:none;vertical-align:-3px}
+.ic svg{width:1em;height:1em}
+@keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+#app{padding-bottom:calc(var(--tabbar-h) + 30px);animation:vin .45s cubic-bezier(.22,1,.36,1)}
+/* ===== Header (Emerald premium, Marriage Bureau v1.4 quality) ===== */
+.header{position:relative;color:#fff;padding:16px 16px 44px;overflow:hidden;border-radius:0 0 28px 28px}
+.header::before{content:'';position:absolute;inset:0;background:var(--hdrgrad)}
+.header::after{content:'';position:absolute;inset:0;background:radial-gradient(420px 200px at 85% -40px,rgba(255,255,255,.28),transparent 60%),radial-gradient(300px 180px at -40px 110%,rgba(0,0,0,.18),transparent 60%),radial-gradient(rgba(242,206,107,.13) 1.5px,transparent 1.6px);background-size:auto,auto,24px 24px;pointer-events:none}
+.hdr-in{position:relative;z-index:1}
+.hdr-top{display:flex;align-items:center;gap:12px}
+.logo{width:52px;height:52px;border-radius:16px;background:rgba(255,255,255,.16);border:1.5px solid rgba(242,206,107,.55);display:flex;align-items:center;justify-content:center;color:var(--gold2);animation:floaty 5s ease-in-out infinite;flex:none;cursor:pointer}
+.logo svg{width:31px;height:31px}
+.hdr-tt{flex:1;min-width:0}
+.header h1{font-size:20px;font-weight:900;letter-spacing:.2px;line-height:1.15;cursor:pointer;color:#fff}
+.header h1 b{color:var(--gold2)}
+body.ur .header h1{font-family:'Jameel',serif;font-weight:normal;font-size:24px;line-height:1.7}
+.header .tag{font-size:10px;letter-spacing:2.4px;text-transform:uppercase;opacity:.92;margin-top:3px;font-weight:700;color:#DFF7EA}
+body.ur .header .tag{font-family:'Jameel',serif;font-size:15px;letter-spacing:0;text-transform:none;line-height:1.9}
+.header .bismillah{font-family:'Jameel',serif;font-size:16px;color:var(--gold2);line-height:2;text-align:center;margin-top:26px;padding:0 4px}
+.header .hawala{font-family:'Jameel',serif;font-size:12.5px;color:#DFF7EA;opacity:.9;line-height:1.9;text-align:center;margin-top:1px}
+.header .sub{font-size:13px;line-height:1.55;font-weight:600;text-align:center;opacity:.95;margin-top:2px}
+body.ur .header .sub{font-size:16px;line-height:1.9;font-weight:normal}
+.header .divider{color:var(--gold2);font-size:12px;text-align:center;margin-top:6px;letter-spacing:6px}
+.langbtn{margin-inline-start:auto;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:20px;padding:7px 13px;font-size:12px;font-weight:800;flex:none;line-height:1.2}
+.modepill{position:absolute;top:76px;inset-inline-end:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);color:#DFF7EA;border-radius:20px;padding:5px 10px;font-size:10px;z-index:2}
+.stats{display:flex;gap:8px;margin-top:13px}
+.stat{flex:1;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:8px 4px;text-align:center}
+.stat .n{font-size:16px;font-weight:900;color:#fff}
+.stat .l{font-size:8.5px;letter-spacing:1px;text-transform:uppercase;opacity:.92;margin-top:2px;font-weight:700}
+body.ur .stat .l{font-size:12px;letter-spacing:0;text-transform:none;line-height:1.7}
+/* ===== Update banner (banner only) ===== */
+.updbar{display:none;margin:12px 16px 0;background:linear-gradient(180deg,#F4FBF7,#E4F3EA);border:1px solid var(--goldsoft);border-radius:14px;padding:11px 13px;align-items:center;gap:10px;box-shadow:var(--shadow)}
+.updbar.on{display:flex}
+.updbar .ut{flex:1;font-size:13px;color:var(--ink2);line-height:1.5}
+.updbar .ut b{color:var(--accent)}
+.updbar .ux{flex:none;color:var(--mut);font-size:16px;padding:4px}
+.updbar .ua{flex:none;color:var(--accent);font-weight:800;font-size:13px;text-decoration:none}
+/* ===== Search pill ===== */
+.searchbar{display:flex;align-items:center;gap:8px;margin:14px 16px 0;background:#fff;border:1.5px solid var(--line2);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:0 12px 28px rgba(7,59,46,.13)}
+[dir=rtl] .searchbar{padding:6px 18px 6px 6px}
+.searchbar.hero-search{margin-top:-27px;position:relative;z-index:3}
+.searchbar input{flex:1;border:none;outline:none;font-size:14px;padding:9px 2px;background:transparent;color:var(--ink);min-width:0}
+.searchbar input:focus{outline:none;border:none}
+.searchbar button{background:var(--accentgrad);color:#fff;border-radius:999px;padding:10px 17px;font-weight:800;font-size:13.5px;flex:none;display:inline-flex;align-items:center;gap:6px}
+body.ur .searchbar button{font-size:15px;line-height:1.6;padding:6px 17px}
+/* ===== Welcome / hero ===== */
+.welcome{margin:16px 16px 0;background:linear-gradient(150deg,#fff,#fdf8e9);border:1px solid #eadfae;border-radius:20px;padding:16px;box-shadow:var(--shadow);animation:rise .5s both}
+.welcome .wt{font-size:17px;font-weight:900;color:var(--accent)}
+body.ur .welcome .wt{font-size:21px;line-height:1.8;font-weight:normal}
+.welcome .ws{font-size:12.5px;color:var(--mut);margin-top:3px;line-height:1.6}
+body.ur .welcome .ws{font-size:15px;line-height:1.9}
+/* ===== Big category cards ===== */
+.big-cards{display:flex;gap:12px;padding:16px 16px 4px}
+.big-card{flex:1;border-radius:22px;padding:20px 12px 16px;color:#fff;text-align:center;box-shadow:var(--shadow2);position:relative;overflow:hidden;animation:rise .5s both}
+.big-card::after{content:'';position:absolute;inset:0;background:radial-gradient(260px 130px at 90% -30px,rgba(255,255,255,.25),transparent 60%);pointer-events:none}
+.big-card.jobs{background:var(--herograd)}
+.big-card.rishte{background:linear-gradient(140deg,#8a5f14,#B8860B 55%,#D6B34A)}
+.big-card .icon{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9a8,#c9a227);border:2px solid #f3d9a4;color:#5c4303;box-shadow:0 4px 10px rgba(0,0,0,.25);position:relative;z-index:1}
+.big-card .icon svg{width:29px;height:29px}
+.big-card .t{font-family:'Jameel',serif;font-size:23px;line-height:1.9;margin-top:2px;color:#ffe9a8;position:relative;z-index:1}
+.big-card .d{font-size:11.5px;opacity:.95;line-height:1.5;position:relative;z-index:1}
+body.ur .big-card .d{font-size:13.5px;line-height:1.8}
+.big-card .count{display:inline-block;margin-top:9px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:3px 11px;border-radius:20px;font-size:11px;font-weight:700;position:relative;z-index:1}
+body.ur .big-card .count{font-size:13px;line-height:1.7}
+/* ===== Sections & cards ===== */
+.sec{padding:18px 16px 2px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sec h2{font-size:17px;font-weight:900;color:var(--accent);display:flex;align-items:center;gap:8px}
+.sec h2 .ic{color:var(--gold);font-size:19px}
+body.ur .sec h2{font-size:20px;line-height:1.8;font-weight:normal}
+.sec button{background:none;color:var(--gold);font-size:12.5px;font-weight:800;flex:none}
+body.ur .sec button{font-size:14.5px;line-height:1.7}
+.cards{padding:10px 16px;display:flex;flex-direction:column;gap:12px}
+.job-card,.profile-card{background:var(--paper);border-radius:20px;padding:15px;box-shadow:var(--shadow);border:1px solid var(--line2);border-inline-start:4px solid var(--gold);text-align:start;width:100%;animation:rise .5s both}
+.job-card:active,.profile-card:active{transform:scale(.985)}
+.job-card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.job-card .role{font-size:16.5px;font-weight:900;color:var(--accent)}
+body.ur .job-card .role{font-size:19px;line-height:1.8;font-weight:normal}
+.job-card .org{font-size:13px;color:var(--ink2);margin-top:1px}
+body.ur .job-card .org{font-size:15px;line-height:1.8}
+.badge{display:inline-block;font-size:10.5px;font-weight:800;padding:4px 10px;border-radius:16px;white-space:nowrap}
+body.ur .badge{font-size:12.5px;line-height:1.7;padding:1px 10px}
+.badge.gold{background:var(--goldgrad);color:#4a3503}
+.badge.green{background:#e2f3ea;color:var(--accent);border:1px solid #9fd3b4}
+.badge.red{background:#fde4e4;color:#9b2226;border:1px solid #f3b3b3}
+.badge.grey{background:#eef3f0;color:var(--mut);border:1px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:9px;font-size:12.5px;color:var(--ink2)}
+.meta .ic{color:var(--accent2)}
+.meta b{color:var(--accent)}
+body.ur .meta{font-size:14.5px;line-height:1.85}
+.salary{margin-top:9px;font-size:15px;font-weight:900;color:var(--accent2)}
+.salary span{font-size:11.5px;color:var(--mut);font-weight:600}
+body.ur .salary span{font-size:13.5px}
+.filters{display:flex;gap:8px;padding:14px 16px 4px;flex-wrap:wrap}
+.chip{font-size:12.5px;padding:8px 15px;border-radius:999px;background:#fff;border:1.5px solid var(--line);color:var(--accent);font-weight:700;box-shadow:0 3px 9px rgba(7,59,46,.05)}
+body.ur .chip{font-size:15px;line-height:1.7;padding:4px 15px}
+.chip.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.profile-card{display:flex;gap:13px}
+.avatar{width:66px;height:66px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:30px;border:2.5px solid var(--gold);box-shadow:0 0 0 4px rgba(242,206,107,.28);overflow:hidden}
+.avatar.boy{background:linear-gradient(150deg,#0E7A5C,#073B2E);color:#fff}
+.avatar.girl{background:linear-gradient(150deg,#DFF3E6,#BFE8D2);color:var(--accent)}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar svg{width:46px;height:46px}
+.profile-card .info{flex:1;min-width:0}
+.profile-card .pid{font-size:10.5px;color:var(--mut);font-weight:800;letter-spacing:.6px}
+.profile-card .name{font-size:16px;font-weight:900;color:var(--accent);margin:1px 0 4px}
+body.ur .profile-card .name{font-size:19px;line-height:1.8;font-weight:normal}
+.profile-card .lines{font-size:12.5px;color:var(--ink2);line-height:1.65}
+body.ur .profile-card .lines{font-size:14.5px;line-height:1.9}
+.profile-card .lines b{color:var(--accent)}
+.badges{display:flex;gap:6px;margin-top:7px;flex-wrap:wrap}
+.namoona-tag{display:inline-block;background:#eef3f0;color:var(--mut);border:1px dashed var(--goldsoft);font-size:10px;font-weight:800;padding:2px 8px;border-radius:12px}
+body.ur .namoona-tag{font-size:12px;line-height:1.7}
+/* ===== Trust / steps / usool ===== */
+.truststrip{margin:14px 16px 0;background:#fff;border:1px solid #eadfae;border-radius:18px;padding:13px 14px;display:flex;gap:11px;align-items:center;box-shadow:var(--shadow);text-align:start;animation:rise .5s both}
+.truststrip .av{flex:none;width:46px;height:46px;border-radius:50%;background:var(--herograd);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;border:2px solid var(--gold)}
+.truststrip .nm{font-weight:900;font-size:14.5px;color:var(--deep)}
+body.ur .truststrip .nm{font-size:17px;line-height:1.8;font-weight:normal}
+.truststrip .sm{font-size:12px;color:var(--ink2);line-height:1.55;margin-top:1px}
+body.ur .truststrip .sm{font-size:14px;line-height:1.85}
+.truststrip a.wa{flex:none;background:#22a35a;color:#fff;font-weight:800;font-size:12.5px;padding:10px 14px;border-radius:11px;text-decoration:none;box-shadow:0 5px 13px rgba(34,163,90,.3)}
+.steps3{display:flex;gap:9px;padding:10px 16px 0}
+.step3{flex:1;background:#fff;border:1px solid var(--line2);border-radius:16px;padding:12px 8px;text-align:center;box-shadow:var(--shadow)}
+.step3 b{display:block;width:27px;height:27px;margin:0 auto 6px;border-radius:50%;background:var(--accent);color:var(--gold2);font-size:13px;line-height:27px}
+.step3 span{font-size:11px;color:var(--ink2);line-height:1.55;display:block}
+body.ur .step3 span{font-size:13.5px;line-height:1.85}
+.usool-card{margin:16px 16px 4px;background:linear-gradient(160deg,#fdf6e0,#f7ecd2);border:1.5px solid var(--gold);border-radius:18px;padding:15px 14px;box-shadow:var(--shadow)}
+.usool-card .t{font-family:'Jameel',serif;font-size:20px;color:var(--accent);line-height:1.9;text-align:center}
+.usool-card p{font-size:12.5px;color:#4a3503;text-align:center;line-height:1.65}
+body.ur .usool-card p{font-size:15px;line-height:1.95}
+/* ===== CTA / buttons ===== */
+.cta{margin:16px 16px 0;background:var(--goldgrad);border-radius:18px;padding:16px;color:#4a3503;text-align:center;box-shadow:0 10px 24px rgba(201,162,39,.35);width:calc(100% - 32px)}
+.cta .t{font-size:17px;font-weight:900}
+body.ur .cta .t{font-size:20px;line-height:1.8;font-weight:normal}
+.cta p{font-size:12.5px;margin-top:2px}
+body.ur .cta p{font-size:14.5px;line-height:1.85}
+.cta-green{background:var(--accentgrad);color:#fff;box-shadow:0 10px 24px rgba(11,107,79,.3)}
+.green-btn{display:block;width:calc(100% - 32px);margin:14px 16px 4px;text-align:center;background:var(--accentgrad);color:#fff;font-weight:900;font-size:15px;padding:14px;border-radius:15px;box-shadow:0 8px 20px rgba(11,107,79,.28)}
+.gold-btn{display:block;width:calc(100% - 32px);margin:14px 16px 4px;text-align:center;background:var(--goldgrad);color:#4a3503;font-weight:900;font-size:15px;padding:14px;border-radius:15px;box-shadow:0 8px 20px rgba(201,162,39,.35)}
+.ghost-btn{display:block;width:calc(100% - 32px);margin:10px 16px 4px;text-align:center;background:#fff;color:var(--accent);font-weight:800;font-size:14px;padding:13px;border-radius:15px;border:1.5px solid var(--line);box-shadow:0 4px 12px rgba(7,59,46,.05)}
+.danger-btn{display:block;width:calc(100% - 32px);margin:10px 16px 4px;text-align:center;background:#fff;color:var(--red);font-weight:800;font-size:14px;padding:13px;border-radius:15px;border:1.5px solid #f3b3b3}
+body.ur .green-btn,body.ur .gold-btn{font-size:17px;line-height:1.8;padding:9px 14px;font-weight:normal}
+body.ur .ghost-btn,body.ur .danger-btn{font-size:16px;line-height:1.8;padding:8px 13px;font-weight:normal}
+.empty{margin:6px 0;background:#fff;border:1.5px dashed var(--goldsoft);border-radius:18px;padding:28px 16px;text-align:center;color:var(--mut);font-size:13.5px;line-height:1.7}
+body.ur .empty{font-size:16px;line-height:1.95}
+.empty .e-ic{font-size:36px;display:block;margin-bottom:6px;color:var(--goldsoft)}
+.empty .e-ic svg{width:40px;height:40px}
+.footer{text-align:center;margin:20px 16px 0;padding:15px 10px 4px;border-top:2px dashed var(--gold);font-size:12.5px;color:var(--mut);line-height:1.9}
+.footer .f-ver{font-size:12.5px;color:var(--mut);line-height:1.9}
+body.ur .footer .f-ver{font-size:14.5px}
+.footer .f-ver b{color:var(--accent);font-weight:900}
+.footer a{color:var(--accent);font-weight:800;text-decoration:none}
+/* ===== Floating tab bar ===== */
+.tabbar{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:452px;height:66px;background:#fff;border:1px solid var(--line);border-radius:24px;display:flex;padding:7px 6px;z-index:50;box-shadow:0 16px 36px rgba(7,59,46,.18)}
+.tab{flex:1;text-align:center;font-size:10.5px;font-weight:700;color:var(--mut);padding:0;line-height:1.25}
+.tab .pill{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;border-radius:17px;padding:3px 0 4px;margin:0 3px}
+.tab .ti{font-size:20px;display:block;line-height:1.1}
+.tab .ti svg{width:21px;height:21px}
+.tab.active{color:var(--gold2)}
+.tab.active .pill{background:var(--accentgrad);color:var(--gold2);border:1px solid var(--gold);box-shadow:0 6px 15px rgba(11,107,79,.3)}
+body.ur .tab{font-size:13px;line-height:1.6}
+/* ===== Sheet / forms ===== */
+.modal{display:none;position:fixed;inset:0;background:rgba(4,40,28,.55);z-index:80}
+.modal.on{display:block}
+.sheet{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;max-height:92vh;overflow-y:auto;background:var(--bg);border-radius:26px 26px 0 0;padding:10px 0 34px;animation:rise .35s cubic-bezier(.22,1,.36,1)}
+.sheet .grab{width:46px;height:5px;border-radius:3px;background:var(--goldsoft);margin:6px auto 4px}
+.sheet h2{font-size:19px;font-weight:900;color:var(--accent);padding:8px 18px 2px}
+body.ur .sheet h2{font-size:22px;line-height:1.85;font-weight:normal}
+.sheet-title{font-size:19px;font-weight:900;color:var(--accent);padding:8px 18px 2px}
+body.ur .sheet-title{font-size:22px;line-height:1.85;font-weight:normal}
+.sheet .sub2{font-size:12.5px;color:var(--mut);padding:0 18px 6px;line-height:1.6}
+body.ur .sheet .sub2{font-size:15px;line-height:1.9}
+.xbtn{position:absolute;top:12px;inset-inline-end:14px;background:#eef3f0;width:34px;height:34px;border-radius:50%;font-size:16px;color:var(--accent);z-index:3}
+.form{padding:6px 16px 4px}
+.pickbtn{width:100%;text-align:start;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:13px 14px;font-size:15px;color:var(--ink);display:flex;justify-content:space-between;align-items:center;box-shadow:0 3px 10px rgba(7,59,46,.05);gap:8px}
+.pickbtn.ph{color:var(--mut)}
+body.ur .pickbtn{font-size:16.5px;line-height:1.8;padding:8px 14px}
+.pickopt{display:block;text-align:start;background:#fff;border:1.5px solid var(--line2);border-radius:13px;padding:13px 14px;margin:0 16px 8px;width:calc(100% - 32px);font-size:14.5px;color:var(--ink)}
+.pickopt.on{border-color:var(--accent2);background:#e2f3ea;font-weight:800;color:var(--accent)}
+body.ur .pickopt{font-size:16.5px;line-height:1.85;padding:8px 14px}
+.radio-row{display:flex;gap:8px}
+.radio{flex:1;text-align:center;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 4px;font-size:13px;font-weight:700;color:var(--ink2)}
+.radio.sel{background:#e2f3ea;border-color:var(--accent2);color:var(--accent)}
+body.ur .radio{font-size:15px;line-height:1.8;padding:7px 4px}
+.checkrow{display:flex;gap:10px;align-items:flex-start;margin:14px 0 4px;font-size:13px;line-height:1.6;color:var(--ink2)}
+body.ur .checkrow{font-size:15px;line-height:1.9}
+.checkrow input{width:20px;height:20px;flex-shrink:0;margin-top:2px;padding:0}
+/* ===== Detail ===== */
+.detail-hero{background:var(--herograd);color:#fff;padding:22px 18px 24px;text-align:center;margin:6px 16px 0;border-radius:24px;box-shadow:var(--shadow2);position:relative;overflow:hidden;animation:rise .5s both}
+.detail-hero::after{content:'';position:absolute;inset:0;background:radial-gradient(340px 170px at 85% -40px,rgba(255,255,255,.25),transparent 60%);pointer-events:none}
+.detail-hero>*{position:relative;z-index:1}
+.detail-hero .avatar{margin:0 auto 9px;width:82px;height:82px;font-size:38px}
+.detail-hero .avatar svg{width:58px;height:58px}
+.detail-hero .hero-ic{font-size:46px;color:var(--gold2);display:block}
+.detail-hero .hero-ic svg{width:50px;height:50px}
+.detail-hero h2{font-size:21px;font-weight:900;color:#fff;padding:0}
+body.ur .detail-hero h2{font-size:25px;line-height:1.85;font-weight:normal}
+.detail-hero p{font-size:12.5px;color:#DFF7EA;margin-top:2px}
+body.ur .detail-hero p{font-size:15px;line-height:1.9}
+.rows{padding:10px 16px 4px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line2);font-size:13.5px}
+body.ur .row{font-size:15.5px;line-height:1.9}
+.row .k{color:var(--mut)}
+.row .v{font-weight:700;color:var(--deep);text-align:end}
+.note-card{margin:14px 16px 4px;background:linear-gradient(160deg,#fdf6e0,#f7ecd2);border:1.5px solid var(--gold);border-radius:16px;padding:13px 14px;font-size:13px;line-height:1.7;color:#4a3503}
+body.ur .note-card{font-size:15.5px;line-height:1.95}
+.note-card b{color:#7a5b00}
+.fee-card{background:#fff;border-radius:18px;padding:16px;margin:12px 16px 0;box-shadow:var(--shadow);border:1px solid var(--line2);border-inline-start:4px solid var(--gold)}
+.fee-card h4{font-size:15px;font-weight:900;color:var(--accent);margin-bottom:6px}
+body.ur .fee-card h4{font-size:18px;line-height:1.85;font-weight:normal}
+.fee-card .price{font-size:23px;font-weight:900;color:var(--accent2)}
+.fee-card p{font-size:12.5px;color:var(--ink2);line-height:1.65;margin-top:5px}
+body.ur .fee-card p{font-size:15px;line-height:1.9}
+.usool{margin:12px 16px 0;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:var(--shadow);border:1px solid var(--line2)}
+.usool li{font-size:13px;color:var(--ink2);line-height:1.7;margin-inline-start:18px;margin-bottom:5px}
+body.ur .usool li{font-size:15.5px;line-height:1.95}
+/* ===== Account / lists / admin ===== */
+.acct-card{margin:14px 16px 4px;background:var(--herograd);color:#fff;border-radius:20px;padding:17px;box-shadow:var(--shadow2);position:relative;overflow:hidden;animation:rise .5s both}
+.acct-card::after{content:'';position:absolute;inset:0;background:radial-gradient(300px 150px at 90% -30px,rgba(255,255,255,.25),transparent 60%);pointer-events:none}
+.acct-card>*{position:relative;z-index:1}
+.acct-card .nm{font-size:17px;font-weight:900;color:#fff}
+body.ur .acct-card .nm{font-size:20px;line-height:1.85;font-weight:normal}
+.acct-card .sm{font-size:12.5px;color:#DFF7EA;margin-top:2px;line-height:1.6}
+body.ur .acct-card .sm{font-size:15px;line-height:1.9}
+.status-pill{display:inline-block;font-size:11px;font-weight:800;padding:4px 11px;border-radius:14px;margin-top:7px}
+body.ur .status-pill{font-size:13px;line-height:1.7;padding:1px 11px}
+.st-active{background:#e2f3ea;color:var(--accent)}
+.st-pending{background:#fdf6dd;color:#7a5b00}
+.st-rejected{background:#fde4e4;color:#9b2226}
+.st-expired{background:#eef3f0;color:var(--mut)}
+.list-item{margin:10px 16px 0;background:#fff;border-radius:16px;padding:14px;box-shadow:var(--shadow);border:1px solid var(--line2)}
+.list-item .t{font-size:14px;font-weight:900;color:var(--accent)}
+body.ur .list-item .t{font-size:16.5px;line-height:1.85;font-weight:normal}
+.list-item .d{font-size:12.5px;color:var(--ink2);line-height:1.6;margin-top:2px}
+body.ur .list-item .d{font-size:14.5px;line-height:1.9}
+.mini-btns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.mini{font-size:12px;font-weight:800;padding:8px 13px;border-radius:11px;border:1.5px solid var(--line);background:#fff;color:var(--accent)}
+body.ur .mini{font-size:14px;line-height:1.7;padding:4px 13px}
+.mini.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+.mini.gold{background:var(--goldgrad);color:#4a3503;border-color:var(--gold)}
+.mini.danger{color:var(--red);border-color:#f3b3b3}
+.adm-tabs{display:flex;gap:8px;padding:12px 16px 2px;flex-wrap:wrap}
+.toast{position:fixed;bottom:calc(var(--tabbar-h) + 18px);left:50%;transform:translateX(-50%) translateY(20px);background:var(--deep);color:#fff;padding:12px 18px;border-radius:14px;font-size:13.5px;z-index:120;opacity:0;pointer-events:none;transition:.25s;max-width:88%;text-align:center;line-height:1.5;box-shadow:var(--shadow2)}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.exitbtn-yes:active{transform:scale(.95);filter:brightness(.9)}
+.exitbtn-no:active{transform:scale(.95);background:#e8ece8}
+</style></head>
+<body>
+<div class="header"><div class="hdr-in">
+  <span class="modepill" id="modepill">Demo</span>
+  <div class="hdr-top">
+    <div class="logo" onclick="logoTap()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.8 2.2 5 3.2 5 6.5V11H7V9.5C7 6.2 10.2 5.2 12 3z"/><path d="M12 3v-1"/><path d="M4 21v-8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8"/><path d="M2.5 21h19"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></svg></div>
+    <div class="hdr-tt">
+      <h1 id="apptitle" onclick="logoTap()">Ulama <b>Jobs &amp; Rishte</b></h1>
+      <div class="tag" id="tagline">For Ulama &amp; Huffaz</div>
+    </div>
+    <button class="langbtn" id="langbtn" onclick="cycleLang()">اردو</button>
+  </div>
+  <div class="bismillah ur-t">النِّكَاحُ مِنْ سُنَّتِي، فَمَنْ لَمْ يَعْمَلْ بِسُنَّتِي فَلَيْسَ مِنِّي</div>
+  <div class="hawala ur-t">(سنن ابن ماجہ: 1846)</div>
+  <div class="sub" id="headsub"></div>
+  <div class="stats">
+    <div class="stat"><div class="n" id="statJobs">–</div><div class="l" id="statJobsL">Jobs</div></div>
+    <div class="stat"><div class="n" id="statPros">–</div><div class="l" id="statProsL">Profiles</div></div>
+    <div class="stat"><div class="n" id="statCities">–</div><div class="l" id="statCitiesL">Cities</div></div>
+  </div>
+</div></div>
+<div class="updbar" id="updbar"><div class="ut" id="updtext"></div><a class="ua" id="updlink" href="#">Update</a><button class="ux" onclick="document.getElementById('updbar').classList.remove('on')">✕</button></div>
+<div id="app"></div>
+<div class="tabbar" id="tabbar"></div>
+<div class="modal" id="modal"><div class="sheet"><div class="grab"></div><button class="xbtn" onclick="closeSheet()">✕</button><div id="sheetbody"></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+'use strict';
+/* Ulama Jobs & Rishte v1.1 — LIVE (Firebase project ulama-jobs-rishte).
+   Usool: profiles/jobs sirf admin tasdeeq ke baad zahir; contact info kabhi
+   public nahi; fees status sirf admin badal sakta hai; ladkiyon ki photo band. */
+const FIREBASE_CONFIG={
+  apiKey:"AIzaSyDyGbLk5No8UzwSmG2zsFp070g-RrMvdLA",
+  authDomain:"ulama-jobs-rishte.firebaseapp.com",
+  projectId:"ulama-jobs-rishte",
+  storageBucket:"ulama-jobs-rishte.firebasestorage.app",
+  messagingSenderId:"909818305009",
+  appId:"1:909818305009:web:ce8653181e22b7af62cc50"
+};
+const APP_VERSION='1.3.0'; /* v1.2.2 (Shah g, 20 Dec 2026): har tab ke neeche saaf version footer line (APP_VERSION se); Invite Friends + update sheet barqarar */
+const APP_VERSION_CODE=11;
+const UPDATE_JSON_URL='https://drive.google.com/uc?export=download&id=1sC0Gt8-xlrMUTEpDCW_SMX3PKBfMCFz0';
+const ADMIN_WHATSAPP='923442805977';
+const PROFILE_FEE_DEFAULT=1000;
+const NUMAYAN_FEE_DEFAULT=200;
+const NUMAYAN_DAYS_DEFAULT=7;
+const JOB_DAYS_DEFAULT=30;
+
+let lang=localStorage.getItem('ujr-lang')||'en';
+function L(ru,en,ur){return lang==='en'?en:(lang==='ur'?(ur||ru):ru)}
+function cycleLang(){lang=lang==='en'?'ur':(lang==='ur'?'ru':'en');localStorage.setItem('ujr-lang',lang);applyLang();render()}
+function applyLang(){document.body.classList.toggle('ur',lang==='ur');document.documentElement.dir=lang==='ur'?'rtl':'ltr';document.getElementById('langbtn').textContent=lang==='en'?'اردو':(lang==='ur'?'Roman':'English');var _t=document.getElementById('apptitle');if(_t)_t.innerHTML=lang==='ur'?'علماء جابز <b>اینڈ رشتے</b>':'Ulama <b>Jobs &amp; Rishte</b>';var _sj=document.getElementById('statJobsL');if(_sj)_sj.textContent=L('Jobs','Jobs','نوکریاں');var _sp=document.getElementById('statProsL');if(_sp)_sp.textContent=L('Profiles','Profiles','پروفائل');var _sc=document.getElementById('statCitiesL');if(_sc)_sc.textContent=L('Cities','Cities','شہر');var _ul=document.getElementById('updlink');if(_ul)_ul.textContent=L('Update karein','Update','اپڈیٹ کریں');document.getElementById('tagline').textContent=L('Ulama o Huffaz ke liye','For Ulama & Huffaz','علماء و حفاظ کے لیے');document.getElementById('headsub').textContent=L('Masajid o madaris ki nokriyan aur ba-pardah rishte','Jobs in masajid & madaris and modest matches','مساجد و مدارس کی نوکریاں اور باپردہ رشتے')}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function uid(){return 'x'+Date.now().toString(36)+Math.random().toString(36).slice(2,8)}
+function hash(s){let h1=0xdeadbeef,h2=0x41c6ce57;for(let r=0;r<60;r++){for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909)}return (h2>>>0).toString(16).padStart(8,'0')+(h1>>>0).toString(16).padStart(8,'0')}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._x);t._x=setTimeout(()=>t.classList.remove('on'),3400)}
+function fmtRs(n){n=Number(n)||0;return 'Rs. '+n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function daysLeft(ts){if(!ts)return 0;return Math.ceil((ts-Date.now())/86400000)}
+function fmtDate(ymd){if(!ymd)return '';const p=String(ymd).split('-');if(p.length!==3)return ymd;const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return Number(p[2])+' '+M[Number(p[1])-1]+' '+p[0]}
+function todayYMD(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function normMobile(m){let d=String(m||'').replace(/[^0-9]/g,'');if(d.startsWith('92'))d='0'+d.slice(2);return d}
+function validMobile(m){return /^03\d{9}$/.test(normMobile(m))}
+
+const CITIES=['Chashma Colony','Chashma Barrage','Kundian','Piplan','Mianwali','Isa Khel','Kamarmushani','Lahore','Karachi','Islamabad','Rawalpindi','Faisalabad','Multan','Peshawar','Quetta','Gujranwala','Sialkot','Sargodha','Bahawalpur','Hyderabad','Abbottabad','Other'];
+const CITY_UR={'Chashma Colony':'چشمہ کالونی','Chashma Barrage':'چشمہ بیراج','Kundian':'کندیاں','Piplan':'پپلاں','Mianwali':'میانوالی','Isa Khel':'عیسیٰ خیل','Kamarmushani':'کمرمشانی','Lahore':'لاہور','Karachi':'کراچی','Islamabad':'اسلام آباد','Rawalpindi':'راولپنڈی','Faisalabad':'فیصل آباد','Multan':'ملتان','Peshawar':'پشاور','Quetta':'کوئٹہ','Gujranwala':'گوجرانوالہ','Sialkot':'سیالکوٹ','Sargodha':'سرگودھا','Bahawalpur':'بہاولپور','Hyderabad':'حیدرآباد','Abbottabad':'ایبٹ آباد','Other':'دیگر'};
+function cityLabel(c){if(!c)return '';if(lang==='ur')return CITY_UR[c]||c;if(c==='Other')return lang==='en'?'Other':'Deegar';return c}
+function cityFromLabel(v){const f=CITIES.find(c=>cityLabel(c)===v);return f||v}
+function cityList(){return (S.settings.cities&&S.settings.cities.length)?S.settings.cities:CITIES}
+const ROLES=['Imam','Qari','Muazzin','Mudarris','Khatib','Nazim-e-Taleemat','Khateeb-o-Imam'];
+function roleLabel(r){const m={'Imam':['Imam','Imam','امام'],'Qari':['Qari','Qari (reciter)','قاری'],'Muazzin':['Muazzin','Muazzin','مؤذن'],'Mudarris':['Mudarris','Mudarris (teacher)','مدرس'],'Khatib':['Khatib','Khatib','خطیب'],'Nazim-e-Taleemat':['Nazim-e-Taleemat','Education supervisor','ناظمِ تعلیمات'],'Khateeb-o-Imam':['Khateeb-o-Imam','Khatib & Imam','خطیب و امام']};const x=m[r];return x?L(x[0],x[1],x[2]):r}
+const TALEEM=['Hafiz-e-Quran','Dars-e-Nizami (Alim)','Dars-e-Nizami (Alima)','Tajweed-o-Qiraat course','Matric','Intermediate (FA/FSc)','BA / BSc','MA / MSc','MS / MPhil','Other'];
+const MASLAK=['Barelvi','Deobandi','Ahl-e-Hadith','Shia','Other'];
+const MARITAL_M=['Kunwara','Talaq-yafta','Bewah (widower)'];
+const MARITAL_F=['Kunwari','Talaq-yafta','Bewah (widow)'];
+const HEIGHTS=[];for(let f=4;f<=6;f++)for(let i=0;i<12;i++){if(f===4&&i<8)continue;HEIGHTS.push(f+"'"+i+'"')}
+function emptyState(){return{accounts:{},jobs:{},profiles:{},applications:{},requests:{},reports:{},settings:{profileFee:PROFILE_FEE_DEFAULT,numayanFee:NUMAYAN_FEE_DEFAULT,numayanDays:NUMAYAN_DAYS_DEFAULT,jobDays:JOB_DAYS_DEFAULT,adminPinHash:'',nextProfileNo:2001,cities:CITIES.slice()}}}
+let S=emptyState();
+
+/* ===== Firebase layer (config milte hi Live) ===== */
+let fb=null,fbReady=false,fbUser=null,adminUser=null;
+function authEmail(mob){let d=normMobile(mob);return d+'@ulama-jobs-rishte.app'}
+function pinPassword(pin){return 'Ujr#'+hash(pin+'ujr-auth-v1')}
+function loadScript(u){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=u;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+async function initFirebase(){
+  if(!FIREBASE_CONFIG){document.getElementById('modepill').textContent='Demo';return}
+  try{
+    await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');
+    await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js');
+    await loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js');
+    firebase.initializeApp(FIREBASE_CONFIG);
+    const adminApp=firebase.initializeApp(FIREBASE_CONFIG,'ujr-admin');
+    fb={db:firebase.firestore(),auth:firebase.auth(),adminAuth:adminApp.auth(),adminDb:adminApp.firestore()};
+    try{await fb.auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL)}catch(e){}
+    try{await fb.adminAuth.setPersistence(firebase.auth.Auth.Persistence.LOCAL)}catch(e){}
+    fbReady=true;
+    var _mp=document.getElementById('modepill');_mp.textContent='Live';_mp.style.display='none';
+    fb.auth.onAuthStateChanged(async u=>{fbUser=u;if(u){await fbLoadMe()}else{S=emptyState();setMe(null);await fbLoadSettings();render()}});
+    fb.adminAuth.onAuthStateChanged(async u=>{adminUser=u;if(u&&adminOn){await fbAdminLoad();openAdmin()}});
+  }catch(e){fbReady=false;document.getElementById('modepill').textContent='Demo'}
+}
+async function fbLoadSettings(){try{const d=await fb.db.collection('settings').doc('main').get();if(d.exists){const v=d.data();if(v.profileFee)S.settings.profileFee=v.profileFee;if(v.numayanFee)S.settings.numayanFee=v.numayanFee;if(v.numayanDays)S.settings.numayanDays=v.numayanDays;if(v.jobDays)S.settings.jobDays=v.jobDays;if(v.cities&&v.cities.length)S.settings.cities=v.cities}}catch(e){}}
+function pubProfile(p){return{id:p.id,accountId:p.accountId,profileNo:p.profileNo,gender:p.gender,name:p.gender==='m'?p.name:'',age:p.age,height:p.height,city:p.city,maslak:p.maslak,taleem:p.taleem,hifz:!!p.hifz,profession:p.profession,marital:p.marital,fatherProf:p.fatherProf,siblings:p.siblings,home:p.home,about:p.about,req:p.req,photo:p.gender==='m'?(p.photo||''):'',photoApproved:!!p.photoApproved,status:p.status,badges:p.badges||{sanad:false,wali:false,verified:false},numayan:!!p.numayan,created:p.created}}
+function pubJob(j){return{id:j.id,accountId:j.accountId,role:j.role,orgName:j.orgName,orgType:j.orgType,city:j.city,areaDetail:j.areaDetail,salMin:j.salMin,salMax:j.salMax,rehaish:!!j.rehaish,khana:!!j.khana,reqHifz:!!j.reqHifz,reqTajweed:!!j.reqTajweed,reqTaleem:j.reqTaleem,reqTajurba:j.reqTajurba,maslak:j.maslak,detail:j.detail,lastDate:j.lastDate,status:j.status,numayanUntil:j.numayanUntil||0,badges:j.badges||{masjid:false},created:j.created,expiresAt:j.expiresAt}}
+async function fbLoadMe(){
+  try{
+    await fbLoadSettings();
+    const ad=await fb.db.collection('accounts').doc(fbUser.uid).get();
+    if(!ad.exists){render();return}
+    const acc=ad.data();acc.id=fbUser.uid;
+    S.accounts[acc.id]=acc;setMe(acc.id);
+    if(acc.profileId){
+      const pd=await fb.db.collection('profiles').doc(acc.profileId).get();
+      if(pd.exists){const p=pd.data();p.id=acc.profileId;
+        try{const pr=await fb.db.collection('privateProfiles').doc(acc.profileId).get();if(pr.exists){const pv=pr.data();p.fullName=pv.fullName||'';p.waliName=pv.waliName||'';p.waliMobile=pv.waliMobile||'';p.mobile=pv.mobile||'';p.feesSentAt=pv.feesSentAt||0}}catch(e){}
+        S.profiles[p.id]=p;
+      }
+    }
+    const jq=await fb.db.collection('jobs').where('status','==','active').get();
+    jq.forEach(d=>{const j=d.data();j.id=d.id;S.jobs[j.id]=j});
+    if(acc.type==='committee'){
+      const mj=await fb.db.collection('jobs').where('accountId','==',acc.id).get();
+      mj.forEach(d=>{const j=d.data();j.id=d.id;S.jobs[j.id]=j});
+      const ap=await fb.db.collection('applications').where('jobAccountId','==',acc.id).get();
+      ap.forEach(d=>{const a=d.data();a.id=d.id;S.applications[a.id]=a});
+    }
+    const myp=myProfile();
+    if(myp&&myp.status==='active'){
+      const qs=await fb.db.collection('profiles').where('status','==','active').get();
+      qs.forEach(d=>{const q=d.data();q.id=d.id;S.profiles[q.id]=q});
+      const r1=await fb.db.collection('requests').where('fromProfileId','==',myp.id).get();
+      r1.forEach(d=>{const r=d.data();r.id=d.id;S.requests[r.id]=r});
+      const r2=await fb.db.collection('requests').where('toProfileId','==',myp.id).get();
+      r2.forEach(d=>{const r=d.data();r.id=d.id;S.requests[r.id]=r});
+    }
+    const ma=await fb.db.collection('applications').where('accountId','==',acc.id).get();
+    ma.forEach(d=>{const a=d.data();a.id=d.id;S.applications[a.id]=a});
+    save();render();
+  }catch(e){render()}
+}
+async function fbAdminLoad(){
+  try{
+    const db=fb.adminDb;
+    const qs=await db.collection('profiles').get();
+    S.profiles={};qs.forEach(d=>{const p=d.data();p.id=d.id;S.profiles[p.id]=p});
+    const pv=await db.collection('privateProfiles').get();
+    pv.forEach(d=>{const p=S.profiles[d.id];if(p){const v=d.data();p.fullName=v.fullName||'';p.waliName=v.waliName||'';p.waliMobile=v.waliMobile||'';p.feesSentAt=v.feesSentAt||0;p.mobile=v.mobile||''}});
+    const jq=await db.collection('jobs').get();
+    S.jobs={};jq.forEach(d=>{const j=d.data();j.id=d.id;S.jobs[j.id]=j});
+    const pj=await db.collection('privateJobs').get();
+    pj.forEach(d=>{const j=S.jobs[d.id];if(j){const v=d.data();j.contactName=v.contactName||'';j.contactMobile=v.contactMobile||'';j.numayanFeesSentAt=v.numayanFeesSentAt||0}});
+    const ac=await db.collection('accounts').get();
+    ac.forEach(d=>{const a=d.data();a.id=d.id;S.accounts[a.id]=a});
+    const ap=await db.collection('applications').get();
+    S.applications={};ap.forEach(d=>{const a=d.data();a.id=d.id;S.applications[a.id]=a});
+    const rq=await db.collection('requests').get();
+    S.requests={};rq.forEach(d=>{const r=d.data();r.id=d.id;S.requests[r.id]=r});
+    const rp=await db.collection('reports').get();
+    S.reports={};rp.forEach(d=>{const r=d.data();r.id=d.id;S.reports[r.id]=r});
+    await fbLoadSettings();
+    save();
+  }catch(e){toast(L('Maloomat load nahi huin. Internet dekhein.','Admin data failed to load. Check internet.','منتظم معلومات لوڈ نہیں ہوئیں۔ انٹرنیٹ دیکھیں۔'))}
+}
+function fbErr(e){toast(L('Internet ka masla hai — dobara koshish karein.','Network problem — please try again.','انٹرنیٹ مسئلہ ہے — دوبارہ کوشش کریں۔'))}
+
+function save(){try{localStorage.setItem('ujr-db-v1',JSON.stringify(S))}catch(e){toast(L('Phone ki jagah bhar gayi hai.','Storage is full.','فون کی جگہ بھر گئی ہے۔'))}}
+function load(){try{const d=JSON.parse(localStorage.getItem('ujr-db-v1')||'null');if(d&&d.accounts){S=Object.assign(emptyState(),d);S.settings=Object.assign(emptyState().settings,d.settings||{})}}catch(e){}}
+let meId=localStorage.getItem('ujr-me')||null;
+let adminOn=sessionStorage.getItem('ujr-admin')==='1';
+function me(){return meId?S.accounts[meId]:null}
+function myProfile(){const m=me();return m&&m.profileId?S.profiles[m.profileId]:null}
+function setMe(id){meId=id;if(id)localStorage.setItem('ujr-me',id);else localStorage.removeItem('ujr-me')}
+
+/* ===== Namoona (demo) data ===== */
+function demoJobs(){const now=Date.now();const D=86400000;return[
+{id:'djob1',demo:true,role:'Imam',orgName:'Jamia Masjid Noor',orgType:'Masjid',city:'Mianwali',areaDetail:'Main Bazaar ke qareeb',salMin:40000,salMax:50000,rehaish:true,khana:true,reqHifz:true,reqTajweed:true,reqTaleem:'Dars-e-Nizami (Alim)',reqTajurba:'3 saal',maslak:'Barelvi',detail:'Paanch waqt ki imamat aur Jummah ka khutba. Bachon ko nazra Quran parhana bhi hoga. Family rehaish masjid ke saath hai.',lastDate:'2027-01-15',status:'active',numayanUntil:now+5*D,badges:{masjid:true},created:now-2*D,expiresAt:now+28*D},
+{id:'djob2',demo:true,role:'Qari',orgName:'Madrasa Taleem-ul-Quran',orgType:'Madrasa',city:'Kundian',areaDetail:'Railway station road',salMin:30000,salMax:35000,rehaish:true,khana:false,reqHifz:true,reqTajweed:true,reqTaleem:'Tajweed-o-Qiraat course',reqTajurba:'2 saal',maslak:'Deobandi',detail:'Hifz class ke liye qari chahiye. Subah aur shaam ki class, hafte mein ek din chhutti.',lastDate:'2027-01-10',status:'active',numayanUntil:0,badges:{masjid:true},created:now-4*D,expiresAt:now+26*D},
+{id:'djob3',demo:true,role:'Muazzin',orgName:'Masjid Bilal',orgType:'Masjid',city:'Chashma Colony',areaDetail:'Block C',salMin:20000,salMax:22000,rehaish:true,khana:true,reqHifz:false,reqTajweed:false,reqTaleem:'Matric',reqTajurba:'',maslak:'Barelvi',detail:'Azaan aur masjid ki dekh bhaal. Awaz achi ho to tarjeeh mile gi.',lastDate:'2027-01-05',status:'active',numayanUntil:0,badges:{masjid:false},created:now-6*D,expiresAt:now+24*D},
+{id:'djob4',demo:true,role:'Mudarris',orgName:'Jamia Islamia',orgType:'Madrasa',city:'Piplan',areaDetail:'',salMin:45000,salMax:55000,rehaish:false,khana:false,reqHifz:true,reqTajweed:true,reqTaleem:'Dars-e-Nizami (Alim)',reqTajurba:'5 saal',maslak:'Deobandi',detail:'Dars-e-Nizami ki ibtidai jamaaton ke liye mudarris. Sanad lazmi hai, test aur interview hoga.',lastDate:'2027-01-20',status:'active',numayanUntil:now+6*D,badges:{masjid:true},created:now-1*D,expiresAt:now+29*D},
+{id:'djob5',demo:true,role:'Khateeb-o-Imam',orgName:'Markazi Jamia Masjid',orgType:'Masjid',city:'Isa Khel',areaDetail:'Tehsil bazaar',salMin:50000,salMax:60000,rehaish:true,khana:true,reqHifz:true,reqTajweed:true,reqTaleem:'Dars-e-Nizami (Alim)',reqTajurba:'5 saal',maslak:'Barelvi',detail:'Jummah khutba, paanch waqt imamat aur haftawari dars. Bayan ka tajurba lazmi.',lastDate:'2027-01-25',status:'active',numayanUntil:0,badges:{masjid:true},created:now-3*D,expiresAt:now+27*D},
+{id:'djob6',demo:true,role:'Qari',orgName:'Madrasa Fatima-tuz-Zahra (Larkiyon ke liye)',orgType:'Madrasa',city:'Mianwali',areaDetail:'',salMin:28000,salMax:32000,rehaish:false,khana:false,reqHifz:true,reqTajweed:true,reqTaleem:'Dars-e-Nizami (Alima)',reqTajurba:'2 saal',maslak:'Barelvi',detail:'Larkiyon ki hifz class ke liye alima/qaria chahiye. Parday ka mukammal intezam hai.',lastDate:'2027-01-12',status:'active',numayanUntil:0,badges:{masjid:false},created:now-5*D,expiresAt:now+25*D}]}
+function demoProfiles(){return[
+{id:'dpro1',demo:true,gender:'m',name:'Hafiz Muhammad Usman',profileNo:2001,age:27,height:"5'8\"",city:'Mianwali',maslak:'Barelvi',taleem:'Dars-e-Nizami (Alim)',hifz:true,profession:'Imam / Qari',marital:'Kunwara',fatherProf:'Retired teacher',siblings:'2 bhai, 1 behen',home:'Apna ghar, Mianwali',about:'Hafiz-e-Quran aur alim hoon. Masjid mein imamat karta hoon, namaz ki pabandi hai.',req:'Hafiza ya alima larki ko tarjeeh, Mianwali ke aas paas.',photo:'',photoApproved:false,status:'active',badges:{sanad:true,wali:false,verified:true},numayan:true,created:1},
+{id:'dpro2',demo:true,gender:'f',name:'',profileNo:2002,age:24,height:"5'4\"",city:'Chashma Colony',maslak:'Barelvi',taleem:'Dars-e-Nizami (Alima)',hifz:true,profession:'Quran teacher (ghar par)',marital:'Kunwari',fatherProf:'WAPDA mulazim',siblings:'1 bhai, 2 behenein',home:'Apna ghar, Chashma Colony',about:'Hafiza aur alima hoon, pardah karti hoon. Ghar par bachiyon ko Quran parhati hoon.',req:'Alim ya hafiz larka, deen-daar aur mustaqil rozgar wala.',photo:'',photoApproved:false,status:'active',badges:{sanad:true,wali:true,verified:true},numayan:true,created:2},
+{id:'dpro3',demo:true,gender:'m',name:'Qari Abdul Rahman',profileNo:2003,age:29,height:"5'10\"",city:'Kundian',maslak:'Deobandi',taleem:'Tajweed-o-Qiraat course',hifz:true,profession:'Qari',marital:'Kunwara',fatherProf:'Kisaan',siblings:'3 bhai',home:'Apna ghar, Kundian',about:'Tajweed ke saath qiraat parhata hoon, madrasa mein hifz class leta hoon.',req:'Deen-daar, taleem-yafta larki.',photo:'',photoApproved:false,status:'active',badges:{sanad:true,wali:false,verified:true},numayan:false,created:3},
+{id:'dpro4',demo:true,gender:'f',name:'',profileNo:2004,age:26,height:"5'3\"",city:'Piplan',maslak:'Deobandi',taleem:'Hafiz-e-Quran',hifz:true,profession:'Ghar par',marital:'Kunwari',fatherProf:'Dukaandaar',siblings:'2 behenein',home:'Apna ghar, Piplan',about:'Hafiza hoon, ghar ke kaam aur deen se lagao hai.',req:'Hafiz ya alim larka, Piplan ya aas paas.',photo:'',photoApproved:false,status:'active',badges:{sanad:true,wali:true,verified:false},numayan:false,created:4},
+{id:'dpro5',demo:true,gender:'m',name:'Mufti Ahmad Raza',profileNo:2005,age:31,height:"5'9\"",city:'Mianwali',maslak:'Barelvi',taleem:'Dars-e-Nizami (Alim)',hifz:true,profession:'Mudarris',marital:'Kunwara',fatherProf:'Imam masjid',siblings:'1 behen',home:'Apna ghar, Mianwali',about:'Jamia mein dars deta hoon, takhassus fil-fiqh kiya hai.',req:'Alima ya hafiza larki ko tarjeeh.',photo:'',photoApproved:false,status:'active',badges:{sanad:true,wali:false,verified:true},numayan:false,created:5},
+{id:'dpro6',demo:true,gender:'f',name:'',profileNo:2006,age:23,height:"5'5\"",city:'Isa Khel',maslak:'Ahl-e-Hadith',taleem:'BA / BSc',hifz:true,profession:'School teacher',marital:'Kunwari',fatherProf:'Teacher',siblings:'2 bhai',home:'Apna ghar, Isa Khel',about:'Hafiza hoon, school mein parhati hoon, parday ka khayal rakhti hoon.',req:'Deen-daar, taleem-yafta larka.',photo:'',photoApproved:false,status:'active',badges:{sanad:false,wali:true,verified:true},numayan:true,created:6}]}
+
+/* ===== Data access ===== */
+function jobExpired(j){return j.expiresAt&&Date.now()>j.expiresAt}
+function jobNumayan(j){return j.numayanUntil&&Date.now()<j.numayanUntil}
+function allJobs(){const real=Object.values(S.jobs).filter(j=>j.status==='active'&&!jobExpired(j));const list=fbReady?real:real.concat(demoJobs().filter(j=>!jobExpired(j)));return list.sort((a,b)=>(jobNumayan(b)?1:0)-(jobNumayan(a)?1:0)||b.created-a.created)}
+function findJob(id){return S.jobs[id]||demoJobs().find(j=>j.id===id)||null}
+function allProfiles(){const myp=myProfile();if(fbReady&&myp&&myp.status==='active'){return Object.values(S.profiles).filter(p=>p.status==='active')}const real=Object.values(S.profiles).filter(p=>p.status==='active'&&!fbReady);return real.concat(demoProfiles()).sort((a,b)=>(b.numayan?1:0)-(a.numayan?1:0)||b.created-a.created)}
+function findProfile(id){return S.profiles[id]||demoProfiles().find(p=>p.id===id)||null}
+function displayName(p){if(p.gender==='f')return L('Profile Number ','Profile Number ','پروفائل نمبر ')+(p.profileNo||'—');return p.name||L('Profile Number ','Profile Number ','پروفائل نمبر ')+(p.profileNo||'—')}
+function avatarSVG(gender){if(gender==='f')return '<svg viewBox="0 0 100 100"><path d="M50 8c16 0 27 12 27 29 0 8-3 16-7 21 9 6 15 16 17 42H13c2-26 8-36 17-42-4-5-7-13-7-21 0-17 11-29 27-29z" fill="#065f46"/><ellipse cx="50" cy="38" rx="11" ry="13" fill="#E8C9A0"/></svg>';return '<svg viewBox="0 0 100 100"><circle cx="50" cy="33" r="17" fill="#8A5A33"/><path d="M14 100c4-24 18-34 36-34s32 10 36 34z" fill="#065f46"/></svg>'}
+function avatarHTML(p){if(p.gender==='m'&&p.photo&&p.photoApproved&&/^data:image\/(jpeg|png|webp);base64,/.test(p.photo))return '<img src="'+esc(p.photo)+'" alt="">';return avatarSVG(p.gender)}
+function badgesHTML(p){let h='';const b=p.badges||{};if(b.verified)h+='<span class="badge green">✓ '+L('Verified','Verified','تصدیق شدہ')+'</span>';if(b.sanad)h+='<span class="badge gold">'+L('Sanad tasdeeq shuda','Sanad verified','سند تصدیق شدہ')+'</span>';if(b.wali)h+='<span class="badge green">'+L('Wali tasdeeq shuda','Wali verified','ولی کی تصدیق شدہ')+'</span>';if(p.numayan)h+='<span class="badge gold">★ '+L('Numayan','Featured','نمایاں')+'</span>';return h}
+function footerHTML(){return '<div class="footer"><div class="f-ver">'+L('Ulama Jobs &amp; Rishte ','Ulama Jobs &amp; Rishte ','علماء جابز اینڈ رشتے ')+'<bdi>v'+APP_VERSION+'</bdi>'+' &middot; Made by <b>Hamza Habib Shah</b></div><div>WhatsApp: <a href="https://wa.me/'+ADMIN_WHATSAPP+'">03442805977</a> &nbsp;·&nbsp; <a href="https://facebook.com/61550677255578">Facebook</a></div></div>'}
+
+/* ===== Navigation / sheets / picker ===== */
+
+/* ===== SVG icons (v1.3.0 premium) ===== */
+const ICN={
+home:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>',
+mosque:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.8 2.2 5 3.2 5 6.5V11H7V9.5C7 6.2 10.2 5.2 12 3z"/><path d="M4 21v-8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8"/><path d="M2.5 21h19"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></svg></span>',
+rings:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14.5" r="5.5"/><circle cx="15.5" cy="14.5" r="5.5"/><path d="m9 9-2-4h4L9 9z"/></svg></span>',
+user:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>',
+search:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></span>',
+pin:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>',
+book:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-4.5-2-8-2v14c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V4c-3.5 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></span>',
+cal:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>',
+shield:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.5V11c0 4.8-3 8.2-7 10-4-1.8-7-5.2-7-10V5.5L12 3z"/><path d="m9 11.5 2.2 2.2L15.5 9.5"/></svg></span>',
+mail:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>',
+heart:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z"/></svg></span>',
+info:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="0.6" fill="currentColor"/></svg></span>',
+wallet:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><circle cx="16.5" cy="15" r="1.1" fill="currentColor"/></svg></span>',
+scroll:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h11a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7"/><path d="M7 4a2 2 0 0 0-2 2v1h4V6a2 2 0 0 0-2-2z"/><path d="M10 10h7M10 14h7"/></svg></span>',
+users:'<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c1.2-3.4 3.7-5 6.5-5s5.3 1.6 6.5 5"/><circle cx="17" cy="9.5" r="2.8"/><path d="M17.5 15.2c2 .4 3.5 1.9 4.2 4.3"/></svg></span>'};
+let view='home';let logoTaps=0;let logoTimer=null;
+function logoTap(){logoTaps++;clearTimeout(logoTimer);logoTimer=setTimeout(()=>logoTaps=0,1600);if(logoTaps>=5){logoTaps=0;adminGate()}}
+function go(v){view=v;render();window.scrollTo(0,0)}
+function openSheet(html,noFooter){document.getElementById('sheetbody').innerHTML=html+(noFooter?'':footerHTML());document.getElementById('modal').classList.add('on');const sh=document.querySelector('.sheet');if(sh)sh.scrollTop=0}
+function closeSheet(){document.getElementById('modal').classList.remove('on')}
+document.getElementById('modal').addEventListener('click',function(e){if(e.target===this)closeSheet()});
+let pickCb=null;
+function openPicker(title,opts,current,cb){pickCb=cb;let h='<h2>'+esc(title)+'</h2><div style="margin-top:10px">';opts.forEach(o=>{h+='<button class="pickopt'+(o===current?' on':'')+'" onclick="pickVal(this)" data-v="'+esc(o)+'">'+esc(o)+(o===current?' ✓':'')+'</button>'});h+='</div>';openSheet(h,true)}
+function pickVal(el){const v=el.getAttribute('data-v');closeSheet();if(pickCb)pickCb(v)}
+function pickBtn(id,val,placeholder){return '<button class="pickbtn'+(val?'':' ph')+'" id="'+id+'" onclick="pickFor(\''+id+'\')"><span>'+esc(val||placeholder)+'</span><span>▾</span></button>'}
+let F={};
+function pickFor(id){
+  const defs={
+    'jf-role':[L('Ohda chunein','Choose role','عہدہ منتخب کریں'),ROLES.map(roleLabel),F.role?roleLabel(F.role):'',v=>{F.role=ROLES.find(r=>roleLabel(r)===v)||v;refreshJobForm()}],
+    'jf-city':[L('Sheher chunein','Choose city','شہر منتخب کریں'),cityList().map(cityLabel),F.city?cityLabel(F.city):'',v=>{F.city=cityFromLabel(v);refreshJobForm()}],
+    'jf-orgtype':[L('Idara chunein','Choose institution','ادارہ منتخب کریں'),['Masjid','Madrasa'],F.orgType||'',v=>{F.orgType=v;refreshJobForm()}],
+    'jf-taleem':[L('Taleem chunein','Choose education','تعلیم منتخب کریں'),TALEEM,F.reqTaleem||'',v=>{F.reqTaleem=v;refreshJobForm()}],
+    'jf-maslak':[L('Maslak chunein','Choose maslak','مسلک منتخب کریں'),MASLAK.concat([L('Koi bhi','Any','کوئی بھی')]),F.maslak||'',v=>{F.maslak=v;refreshJobForm()}],
+    'pf-city':[L('Sheher chunein','Choose city','شہر منتخب کریں'),cityList().map(cityLabel),F.city?cityLabel(F.city):'',v=>{F.city=cityFromLabel(v);refreshProfileForm()}],
+    'pf-taleem':[L('Taleem chunein','Choose education','تعلیم منتخب کریں'),TALEEM,F.taleem||'',v=>{F.taleem=v;refreshProfileForm()}],
+    'pf-maslak':[L('Maslak chunein','Choose maslak','مسلک منتخب کریں'),MASLAK,F.maslak||'',v=>{F.maslak=v;refreshProfileForm()}],
+    'pf-marital':[L('Azwaaji halat','Marital status','ازدواجی حالت'),F.gender==='f'?MARITAL_F:MARITAL_M,F.marital||'',v=>{F.marital=v;refreshProfileForm()}],
+    'pf-height':[L('Qad chunein','Choose height','قد منتخب کریں'),HEIGHTS,F.height||'',v=>{F.height=v;refreshProfileForm()}]
+  };
+  const d=defs[id];if(d)openPicker(d[0],d[1],d[2],d[3]);
+}
+function renderTabs(){const tabs=[['home',ICN.home,L('Home','Home','مرکزی صفحہ')],['jobs',ICN.mosque,L('Jobs','Jobs','نوکریاں')],['rishte',ICN.rings,L('Rishte','Matches','رشتے')],['profile',ICN.user,L('Profile','Profile','پروفائل')]];document.getElementById('tabbar').innerHTML=tabs.map(t=>'<button class="tab'+(view===t[0]?' active':'')+'" onclick="go(\''+t[0]+'\')"><span class="pill"><span class="ti">'+t[1]+'</span>'+t[2]+'</span></button>').join('')}
+function render(){renderTabs();try{document.getElementById('statJobs').textContent=allJobs().length;document.getElementById('statPros').textContent=allProfiles().length;document.getElementById('statCities').textContent=cityList().length}catch(e){}const app=document.getElementById('app');if(view==='home')app.innerHTML=homeHTML();else if(view==='jobs')app.innerHTML=jobsHTML();else if(view==='rishte')app.innerHTML=rishteHTML();else app.innerHTML=profileHTML()}
+
+/* ===== Home ===== */
+function jobCard(j){const dl=j.lastDate?daysLeft(new Date(j.lastDate+'T23:59:59').getTime()):99;let b='';if(jobNumayan(j))b+='<span class="badge gold">★ '+L('Numayan','Featured','نمایاں')+'</span>';if(j.badges&&j.badges.masjid)b+='<span class="badge green">✓ '+L('Masjid tasdeeq shuda','Masjid verified','مسجد تصدیق شدہ')+'</span>';if(dl>=0&&dl<=3)b+='<span class="badge red">'+dl+' '+L('din baqi','days left','دن باقی')+'</span>';if(j.demo)b+='<span class="namoona-tag">'+L('Namoona','Sample','نمونہ')+'</span>';
+  return '<button class="job-card" onclick="openJob(\''+j.id+'\')"><div class="top"><div><div class="role">'+esc(roleLabel(j.role))+'</div><div class="org">'+esc(j.orgName)+' — '+esc(cityLabel(j.city))+'</div></div><div style="display:flex;flex-direction:column;gap:4px;align-items:flex-end">'+b+'</div></div><div class="meta"><span>'+ICN.pin+' <b>'+esc(cityLabel(j.city))+'</b></span>'+(j.rehaish?'<span>'+ICN.home+' '+L('Rehaish mojood','Residence provided','رہائش موجود')+'</span>':'')+(j.reqHifz?'<span>'+ICN.book+' '+L('Hifz lazmi','Hifz required','حفظ لازمی')+'</span>':'')+(j.lastDate?'<span>'+ICN.cal+' '+L('Aakhri tareekh','Last date','آخری تاریخ')+': <b>'+fmtDate(j.lastDate)+'</b></span>':'')+'</div><div class="salary">'+fmtRs(j.salMin)+(j.salMax&&j.salMax!==j.salMin?' – '+fmtRs(j.salMax):'')+' <span>/ '+L('mahina','month','مہینہ')+'</span></div></button>'}
+function profileCard(p){return '<button class="profile-card" onclick="openProfile(\''+p.id+'\')"><div class="avatar '+(p.gender==='f'?'girl':'boy')+'">'+avatarHTML(p)+'</div><div class="info"><div class="pid">PROFILE '+(p.profileNo||'—')+(p.demo?' · '+L('NAMOONA','SAMPLE','نمونہ'):'')+'</div><div class="name">'+esc(displayName(p))+'</div><div class="lines">'+L('Umar','Age','عمر')+': <b>'+esc(p.age)+'</b> · '+esc(p.taleem||'')+(p.hifz?' · <b>'+L('Hafiz/Hafiza','Hafiz/Hafiza','حافظ/حافظہ')+'</b>':'')+'<br>'+esc(p.profession||'')+' · '+esc(cityLabel(p.city))+' · '+esc(p.maslak||'')+'</div><div class="badges">'+badgesHTML(p)+'</div></div></button>'}
+function homeHTML(){
+  const jobs=allJobs();const pros=allProfiles();
+  let h='<div class="searchbar hero-search"><input id="homeq" placeholder="'+L('Job, sheher ya idara search karein…','Search job, city or institution…','نوکری، شہر یا ادارہ تلاش کریں…')+'" onkeydown="if(event.key===\'Enter\')homeSearch()"><button onclick="homeSearch()">'+ICN.search+L('Search','Search','تلاش')+'</button></div>';
+h+='<div class="welcome"><div class="wt">'+L('Assalamu Alaikum!','Assalamu Alaikum!','السلام علیکم!')+'</div><div class="ws">'+L('Ulama o Huffaz ke liye masajid o madaris ki nokriyan aur ba-pardah rishte — ek hi jagah.','Masjid & madrasa jobs and modest matches for Ulama & Huffaz — in one place.','علماء و حفاظ کے لیے مساجد و مدارس کی نوکریاں اور باپردہ رشتے — ایک ہی جگہ۔')+'</div></div>';
+h+='<div class="big-cards"><button class="big-card jobs" onclick="go(\'jobs\')"><div class="icon">'+ICN.mosque.replace('class="ic"','')+'</div><div class="t ur-t">نوکریاں</div><div class="d">'+L('Imam, Qari, Muazzin, Mudarris','Imam, Qari, Muazzin, Mudarris','امام، قاری، مؤذن، مدرس')+'</div><span class="count">'+jobs.length+' '+L('jobs','jobs','نوکریاں')+'</span></button><button class="big-card rishte" onclick="go(\'rishte\')"><div class="icon">'+ICN.rings.replace('class="ic"','')+'</div><div class="t ur-t">رشتے</div><div class="d">'+L('Ulama o Huffaz ke ba-pardah rishte','Modest matches for Ulama & Huffaz','علماء و حفاظ کے باپردہ رشتے')+'</div><span class="count">'+pros.length+' '+L('profiles','profiles','پروفائل')+'</span></button></div>';
+  h+='<div class="truststrip"><div class="av">H</div><div style="flex:1;min-width:0"><div class="nm">'+L('Admin: Hamza Habib Shah','Admin: Hamza Habib Shah','منتظم: محمد حمزہ حبیب شاہ')+'</div><div class="sm">'+L('Chashma, Mianwali — masajid o madaris ki nokriyan aur ba-pardah rishte.','Chashma, Mianwali — masjid & madrasa jobs and modest matches.','چشمہ، میانوالی — مساجد و مدارس کی نوکریاں اور باپردہ رشتے۔')+'</div></div><a class="wa" href="https://wa.me/'+ADMIN_WHATSAPP+'">WhatsApp</a></div>';
+h+='<div class="sec"><h2>'+ICN.mosque+L('Taaza Jobs','Latest Jobs','تازہ نوکریاں')+'</h2><button onclick="go(\'jobs\')">'+L('Sab dekhein','See all','سب دیکھیں')+(lang==='ur'?' ‹':' ›')+'</button></div><div class="cards">'+(jobs.length?jobs.slice(0,3).map(jobCard).join(''):emptyBox(ICN.mosque,L('Abhi koi job nahi hai. Masjid/madrasa nokri shaya karein to yahan nazar aaye gi.','No jobs yet. When a masjid/madrasa posts a job it will appear here.','ابھی کوئی نوکری نہیں ہے۔ مسجد/مدرسہ نوکری شائع کرے تو یہاں نظر آئے گی۔')))+'</div>';
+  const numPros=pros.filter(p=>p.numayan).slice(0,3);
+  h+='<div class="sec"><h2>'+ICN.rings+L('Numayan Rishte','Featured Matches','نمایاں رشتے')+'</h2><button onclick="go(\'rishte\')">'+L('Sab dekhein','See all','سب دیکھیں')+(lang==='ur'?' ‹':' ›')+'</button></div><div class="cards">'+(numPros.length?numPros.map(profileCard).join(''):(pros.length?pros.slice(0,3).map(profileCard).join(''):emptyBox(ICN.rings,L('Abhi koi profile nahi hai.','No profiles yet.','ابھی کوئی پروفائل نہیں ہے۔'))))+'</div>';
+  h+='<div class="sec"><h2>'+ICN.shield+L('Tasdeeq ka tareeqa','How verification works','تصدیق کا طریقہ')+'</h2></div><div class="steps3"><div class="step3"><b>1</b><span>'+L('Account banayein — bilkul muft','Create an account — completely free','اکاؤنٹ بنائیں — بالکل مفت')+'</span></div><div class="step3"><b>2</b><span>'+L('Admin phone par tasdeeq karta hai','Admin verifies by phone','منتظم فون پر تصدیق کرتا ہے')+'</span></div><div class="step3"><b>3</b><span>'+L('Rabta admin aur wali ke zariye','Contact via admin and wali','رابطہ منتظم اور ولی کے ذریعے')+'</span></div></div>';
+h+='<div class="usool-card"><div class="t">ہمارا اصول</div><p>'+L('Kisi ka number kabhi zahir nahi hota — rabta sirf admin aur wali ke zariye. Larkiyon ki photo bilkul nahi.','Phone numbers are never shown — contact is only through admin and wali. No photos of girls, ever.','کسی کا نمبر کبھی ظاہر نہیں ہوتا — رابطہ صرف منتظم اور ولی کے ذریعے۔ لڑکیوں کی تصویر بالکل نہیں۔')+'</p></div>';
+  const m=me();
+  if(!m)h+='<button class="cta" onclick="openSignup()"><div class="t">'+L('Account banayein','Create account','اکاؤنٹ بنائیں')+'</div><p>'+L('Job dhoondhne, nokri shaya karne ya rishta profile ke liye','For finding a job, posting a job, or a match profile','نوکری ڈھونڈنے، نوکری لگانے یا رشتہ پروفائل کے لیے')+'</p></button>';
+  else if(m.type==='committee')h+='<button class="cta cta-green" onclick="openJobForm()"><div class="t">'+L('Nokri shaya karein','Post a job','نوکری شائع کریں')+'</div><p>'+L('Masjid/madrasa ke liye muft','Free for masajid/madaris','مسجد/مدرسے کے لیے مفت')+'</p></button>';
+  h+=footerHTML();return h;
+}
+function emptyBox(icon,text){return '<div class="empty"><span class="e-ic">'+icon+'</span>'+esc(text)+'</div>'}
+
+/* ===== Jobs ===== */
+let JF={role:'',city:'',q:''};
+function homeSearch(){const v=document.getElementById('homeq');JF.q=v?v.value.trim():'';go('jobs')}
+function jobsHTML(){
+  const m=me();
+  let h='<div class="sec"><h2>'+ICN.mosque+L('Jobs','Jobs','نوکریاں')+'</h2>'+(m&&m.type==='committee'?'<button onclick="openJobForm()">+ '+L('Nokri shaya karein','Post job','نوکری شائع کریں')+'</button>':'')+'</div>';
+  h+='<div class="searchbar" style="margin:10px 16px 0"><input id="jq" value="'+esc(JF.q||'')+'" placeholder="'+L('Job, sheher ya idara search karein…','Search job, city or institution…','نوکری، شہر یا ادارہ تلاش کریں…')+'" onkeydown="if(event.key===\'Enter\'){JF.q=this.value.trim();render()}"><button onclick="JF.q=document.getElementById(\'jq\').value.trim();render()">'+ICN.search+'</button></div>';
+  h+='<div class="filters"><button class="chip'+(!JF.role?' active':'')+'" onclick="JF.role=\'\';render()">'+L('Sab','All','سب')+'</button>'+ROLES.map(r=>'<button class="chip'+(JF.role===r?' active':'')+'" onclick="JF.role=\''+r+'\';render()">'+esc(roleLabel(r))+'</button>').join('')+'</div>';
+  h+='<div style="padding:10px 16px 0"><button class="pickbtn'+(JF.city?'':' ph')+'" onclick="openPicker(\''+L('Sheher chunein','Choose city','شہر منتخب کریں')+'\',[\''+L('Sab sheher','All cities','سب شہر')+'\'].concat(cityList().map(cityLabel)),JF.city?cityLabel(JF.city):\''+L('Sab sheher','All cities','سب شہر')+'\',v=>{JF.city=(v===\''+L('Sab sheher','All cities','سب شہر')+'\')?\'\':cityFromLabel(v);render()})"><span>'+ICN.pin+' '+esc(JF.city?cityLabel(JF.city):L('Sab sheher','All cities','سب شہر'))+'</span><span>▾</span></button></div>';
+  let list=allJobs();
+  if(JF.q){const q=JF.q.toLowerCase();list=list.filter(j=>((j.orgName||'')+' '+roleLabel(j.role)+' '+cityLabel(j.city)+' '+(j.reqTaleem||'')).toLowerCase().includes(q))}
+  if(JF.role)list=list.filter(j=>j.role===JF.role);
+  if(JF.city)list=list.filter(j=>j.city===JF.city);
+  h+='<div class="cards">'+(list.length?list.map(jobCard).join(''):emptyBox(ICN.mosque,L('Is filter mein koi job nahi mili. Filter badal kar dekhein.','No jobs match this filter. Try another filter.','اس فلٹر میں کوئی نوکری نہیں ملی۔ فلٹر بدل کر دیکھیں۔')))+'</div>';
+  if(!m)h+='<button class="cta cta-green" onclick="openSignup()"><div class="t">'+L('Job ke liye darkhwast deni hai?','Want to apply for a job?','نوکری کے لیے درخواست دینی ہے؟')+'</div><p>'+L('Pehle account banayein — darkhwast bilkul muft hai','Create an account first — applying is completely free','پہلے اکاؤنٹ بنائیں — درخواست بالکل مفت ہے')+'</p></button>';
+  h+=footerHTML();return h;
+}
+
+function openJob(id){
+  const j=findJob(id);if(!j)return;
+  const m=me();const mine=m&&j.accountId===m.id;
+  const applied=m&&Object.values(S.applications).some(a=>a.jobId===j.id&&a.accountId===m.id);
+  let h='<div class="detail-hero"><span class="hero-ic">'+ICN.mosque.replace('class="ic"','')+'</span><h2>'+esc(roleLabel(j.role))+'</h2><p>'+esc(j.orgName)+' — '+esc(cityLabel(j.city))+(j.demo?' · '+L('Namoona job','Sample job','نمونہ نوکری'):'')+'</p><div class="badges" style="justify-content:center;margin-top:8px">'+(jobNumayan(j)?'<span class="badge gold">★ '+L('Numayan','Featured','نمایاں')+'</span>':'')+(j.badges&&j.badges.masjid?'<span class="badge green">✓ '+L('Masjid tasdeeq shuda','Masjid verified','مسجد تصدیق شدہ')+'</span>':'')+'</div></div>';
+  h+='<div class="rows">';
+  h+='<div class="row"><span class="k">'+L('Tankhwah','Salary','تنخواہ')+'</span><span class="v">'+fmtRs(j.salMin)+(j.salMax&&j.salMax!==j.salMin?' – '+fmtRs(j.salMax):'')+' / '+L('mahina','month','مہینہ')+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Sheher','City','شہر')+'</span><span class="v">'+esc(cityLabel(j.city))+(j.areaDetail?' — '+esc(j.areaDetail):'')+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Idara','Institution','ادارہ')+'</span><span class="v">'+esc(j.orgType==='Madrasa'?L('Madrasa','Madrasa','مدرسہ'):L('Masjid','Masjid','مسجد'))+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Rehaish','Residence','رہائش')+'</span><span class="v">'+(j.rehaish?L('Mojood hai','Provided','موجود ہے'):L('Nahi hai','Not provided','نہیں ہے'))+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Khana','Food','کھانا')+'</span><span class="v">'+(j.khana?L('Mojood hai','Provided','موجود ہے'):L('Nahi hai','Not provided','نہیں ہے'))+'</span></div>';
+  if(j.reqTaleem)h+='<div class="row"><span class="k">'+L('Matlooba taleem','Required education','مطلوبہ تعلیم')+'</span><span class="v">'+esc(j.reqTaleem)+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Hifz-e-Quran','Hifz-e-Quran','حفظِ قرآن')+'</span><span class="v">'+(j.reqHifz?L('Lazmi','Required','لازمی'):L('Lazmi nahi','Not required','لازمی نہیں'))+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Tajweed','Tajweed','تجوید')+'</span><span class="v">'+(j.reqTajweed?L('Lazmi','Required','لازمی'):L('Lazmi nahi','Not required','لازمی نہیں'))+'</span></div>';
+  if(j.reqTajurba)h+='<div class="row"><span class="k">'+L('Tajurba','Experience','تجربہ')+'</span><span class="v">'+esc(j.reqTajurba)+'</span></div>';
+  if(j.maslak)h+='<div class="row"><span class="k">'+L('Maslak','Maslak','مسلک')+'</span><span class="v">'+esc(j.maslak)+'</span></div>';
+  if(j.lastDate)h+='<div class="row"><span class="k">'+L('Darkhwast ki aakhri tareekh','Application deadline','درخواست کی آخری تاریخ')+'</span><span class="v">'+fmtDate(j.lastDate)+'</span></div>';
+  h+='</div>';
+  if(j.detail)h+='<div class="note-card"><b>'+L('Tafseel:','Details:','تفصیل:')+'</b> '+esc(j.detail)+'</div>';
+  h+='<div class="note-card">'+L('Darkhwast admin ke zariye committee tak jata hai. Committee ka number zahir nahi hota. <b>Job ke badle koi paisay mange to foran report karein — darkhwast bilkul muft hai.</b>','Applications reach the committee through admin. The committee number is never shown. <b>If anyone asks for money for this job, report at once — applying is completely free.</b>','درخواست منتظم کے ذریعے کمیٹی تک جاتی ہے۔ کمیٹی کا نمبر ظاہر نہیں ہوتا۔ <b>نوکری کے بدلے کوئی پیسے مانگے تو فوراً رپورٹ کریں — درخواست بالکل مفت ہے۔</b>')+'</div>';
+  if(j.demo)h+='<button class="green-btn" onclick="openSignup()">'+L('Darkhwast ke liye account banayein','Create an account to apply','درخواست کے لیے اکاؤنٹ بنائیں')+'</button>';
+  else if(!m)h+='<button class="green-btn" onclick="openLogin()">'+L('Darkhwast ke liye login karein','Log in to apply','درخواست کے لیے لاگ اِن کریں')+'</button>';
+  else if(mine)h+='<button class="gold-btn" onclick="openJobForm(\''+j.id+'\')">'+L('Nokri tabdeel karein','Edit job','نوکری تبدیل کریں')+'</button>';
+  else if(applied)h+='<div class="note-card" style="text-align:center"><b>'+L('Aap darkhwast de chuke hain','You have already applied','آپ درخواست دے چکے ہیں')+'</b></div>';
+  else if(m.type==='aalim')h+='<button class="green-btn" onclick="openApply(\''+j.id+'\')">'+L('Darkhwast dein (muft)','Apply (free)','درخواست دیں (مفت)')+'</button>';
+  else h+='<div class="note-card" style="text-align:center">'+L('Job ke liye sirf Aalim/Hafiz account se darkhwast hoti hai.','Only Aalim/Hafiz accounts can apply for jobs.','نوکری کے لیے صرف عالم/حافظ اکاؤنٹ سے درخواست ہوتی ہے۔')+'</div>';
+  if(!j.demo&&!mine)h+='<button class="danger-btn" onclick="reportTarget(\'job\',\''+j.id+'\')">⚠ '+L('Report karein','Report','رپورٹ کریں')+'</button>';
+  openSheet(h);
+}
+function openApply(jobId){
+  const j=findJob(jobId);const m=me();const p=myProfile();
+  F={jobId:jobId};
+  let h='<h2>'+L('Nokri ke liye darkhwast dein','Apply for job','نوکری کے لیے درخواست')+'</h2><div class="sub2">'+esc(roleLabel(j.role))+' — '+esc(j.orgName)+', '+esc(cityLabel(j.city))+'</div><div class="form">';
+  h+='<label class="fl">'+L('Aap ka naam','Your name','آپ کا نام')+' <span class="req">*</span></label><input id="ap-name" value="'+esc(m.name||'')+'">';
+  h+='<label class="fl">'+L('Mobile number','Mobile number','موبائل نمبر')+' <span class="req">*</span></label><input id="ap-mob" inputmode="tel" value="'+esc(m.mobile||'')+'"><div class="hint">'+L('Number sirf admin aur (tasdeeq ke baad) committee ko milega, app par zahir nahi hoga.','Your number goes only to admin and (after verification) the committee; it is never shown in the app.','نمبر صرف منتظم اور (تصدیق کے بعد) کمیٹی کو ملے گا، ایپ پر ظاہر نہیں ہوگا۔')+'</div>';
+  h+='<label class="fl">'+L('Taleem','Education','تعلیم')+'</label>'+pickBtn('ap-taleem',p?p.taleem:'',L('Chunein','Choose','منتخب کریں'));
+  F.apTaleem=p?p.taleem:'';
+  h+='<label class="fl">'+L('Tajurba','Experience','تجربہ')+'</label><input id="ap-taj" placeholder="'+L('Masalan: 3 saal imamat','e.g. 3 years as imam','مثلاً: 3 سال امامت')+'">';
+  h+='<label class="fl">'+L('Committee ke liye paigham','Message for the committee','کمیٹی کے لیے پیغام')+'</label><textarea id="ap-msg" placeholder="'+L('Apne baare mein mukhtasar likhein','Write briefly about yourself','اپنے بارے میں مختصر لکھیں')+'"></textarea>';
+  h+='</div><button class="green-btn" onclick="submitApply()">'+L('Darkhwast bhejein','Send application','درخواست بھیجیں')+'</button>';
+  openSheet(h);
+}
+async function submitApply(){
+  const name=document.getElementById('ap-name').value.trim();
+  const mob=normMobile(document.getElementById('ap-mob').value);
+  if(!name){toast(L('Naam likhein.','Please enter your name.','نام لکھیں۔'));return}
+  if(!validMobile(mob)){toast(L('Sahi mobile number likhein (03xxxxxxxxx).','Enter a valid mobile number (03xxxxxxxxx).','صحیح موبائل نمبر لکھیں (03xxxxxxxxx)۔'));return}
+  const j=findJob(F.jobId);const m=me();
+  const app={id:uid(),jobId:j.id,jobAccountId:j.accountId,accountId:m.id,name:name,mobile:mob,taleem:F.apTaleem||'',tajurba:document.getElementById('ap-taj').value.trim(),message:document.getElementById('ap-msg').value.trim(),status:'pending',created:Date.now()};
+  if(fbReady){try{await fb.db.collection('applications').doc(app.id).set(app)}catch(e){fbErr(e);return}}
+  S.applications[app.id]=app;save();closeSheet();
+  toast(L('Darkhwast bhej di gayi! Admin tasdeeq ke baad committee tak bhejega.','Application sent! Admin will forward it to the committee after verification.','درخواست بھیج دی گئی! منتظم تصدیق کے بعد کمیٹی تک بھیجے گا۔'));
+  render();
+}
+function openJobForm(editId){
+  const m=me();
+  if(!m){openLogin();return}
+  if(m.type!=='committee'){toast(L('Job sirf Masjid/Madrasa committee account se lagti hai.','Only Masjid/Madrasa committee accounts can post jobs.','نوکری صرف مسجد/مدرسہ کمیٹی اکاؤنٹ سے لگتی ہے۔'));return}
+  const j=editId?S.jobs[editId]:null;
+  F={editId:editId||'',role:j?j.role:'',orgType:j?j.orgType:'Masjid',city:j?j.city:'',reqTaleem:j?j.reqTaleem:'',maslak:j?j.maslak:'',rehaish:j?!!j.rehaish:false,khana:j?!!j.khana:false,reqHifz:j?!!j.reqHifz:false,reqTajweed:j?!!j.reqTajweed:false};
+  F._keep={org:j?j.orgName:(m.orgName||''),area:j?j.areaDetail:'',salMin:j?j.salMin:'',salMax:j?j.salMax:'',taj:j?j.reqTajurba:'',detail:j?j.detail:'',last:j?j.lastDate:'',cname:j?j.contactName:'',cmob:j?j.contactMobile:''};
+  F._fresh=true;
+  refreshJobForm();
+}
+function refreshJobForm(){
+  const k=F._keep||{};
+  if(!F._fresh){
+    const val=id=>{const e=document.getElementById(id);return e?e.value:undefined};
+    const keep=(id,key)=>{const v=val(id);if(v!==undefined)k[key]=v};
+    keep('jf-org','org');keep('jf-area','area');keep('jf-salmin','salMin');keep('jf-salmax','salMax');keep('jf-taj','taj');keep('jf-detail','detail');keep('jf-last','last');keep('jf-cname','cname');keep('jf-cmob','cmob');
+  }
+  F._fresh=false;
+  F._keep=k;
+  const tog=(key,label)=>'<div class="radio-row" style="margin-top:4px"><button class="radio'+(F[key]?' sel':'')+'" onclick="F.'+key+'=true;refreshJobForm()">'+L('Haan','Yes','ہاں')+'</button><button class="radio'+(!F[key]?' sel':'')+'" onclick="F.'+key+'=false;refreshJobForm()">'+L('Nahi','No','نہیں')+'</button></div>';
+  let h='<h2>'+(F.editId?L('Nokri tabdeel karein','Edit job','نوکری تبدیل کریں'):L('Nokri shaya karein','Post a job','نوکری شائع کریں'))+'</h2><div class="sub2">'+L('Nokri shaya karna muft hai.','Posting is free.','نوکری شائع کرنا مفت ہے۔')+'</div><div class="form">';
+  h+='<label class="fl">'+L('Ohda','Role','عہدہ')+' <span class="req">*</span></label>'+pickBtn('jf-role',F.role?roleLabel(F.role):'',L('Ohda chunein','Choose role','عہدہ منتخب کریں'));
+  h+='<label class="fl">'+L('Masjid/Madrasa ka naam','Masjid/Madrasa name','مسجد/مدرسے کا نام')+' <span class="req">*</span></label><input id="jf-org" value="'+esc(k.org||'')+'">';
+  h+='<label class="fl">'+L('Idara','Institution','ادارہ')+'</label>'+pickBtn('jf-orgtype',F.orgType,L('Chunein','Choose','منتخب کریں'));
+  h+='<label class="fl">'+L('Sheher','City','شہر')+' <span class="req">*</span></label>'+pickBtn('jf-city',F.city?cityLabel(F.city):'',L('Sheher chunein','Choose city','شہر منتخب کریں'));
+  h+='<label class="fl">'+L('Ilaqa / pata (mukhtasar)','Area / short address','علاقہ / پتہ (مختصر)')+'</label><input id="jf-area" value="'+esc(k.area||'')+'">';
+  h+='<label class="fl">'+L('Tankhwah kam se kam (Rs.)','Minimum salary (Rs.)','تنخواہ کم سے کم (روپے)')+' <span class="req">*</span></label><input id="jf-salmin" inputmode="numeric" value="'+esc(k.salMin||'')+'" placeholder="40000"><div class="hint">'+L('Tankhwah likhna lazmi hai — baghair tankhwah job zahir nahi hoti.','Salary is required — jobs without salary are not shown.','تنخواہ لکھنا لازمی ہے — بغیر تنخواہ نوکری شائع نہیں ہوتی۔')+'</div>';
+  h+='<label class="fl">'+L('Tankhwah zyada se zyada (Rs.)','Maximum salary (Rs.)','تنخواہ زیادہ سے زیادہ (روپے)')+'</label><input id="jf-salmax" inputmode="numeric" value="'+esc(k.salMax||'')+'" placeholder="50000">';
+  h+='<label class="fl">'+L('Rehaish mojood hai?','Residence provided?','رہائش موجود ہے؟')+'</label>'+tog('rehaish');
+  h+='<label class="fl">'+L('Khana mojood hai?','Food provided?','کھانا موجود ہے؟')+'</label>'+tog('khana');
+  h+='<label class="fl">'+L('Matlooba taleem','Required education','مطلوبہ تعلیم')+'</label>'+pickBtn('jf-taleem',F.reqTaleem||'',L('Chunein','Choose','منتخب کریں'));
+  h+='<label class="fl">'+L('Hifz-e-Quran lazmi hai?','Is Hifz-e-Quran required?','حفظِ قرآن لازمی ہے؟')+'</label>'+tog('reqHifz');
+  h+='<label class="fl">'+L('Tajweed lazmi hai?','Is Tajweed required?','تجوید لازمی ہے؟')+'</label>'+tog('reqTajweed');
+  h+='<label class="fl">'+L('Tajurba','Experience','تجربہ')+'</label><input id="jf-taj" value="'+esc(k.taj||'')+'" placeholder="'+L('Masalan: 3 saal','e.g. 3 years','مثلاً: 3 سال')+'">';
+  h+='<label class="fl">'+L('Maslak ki tarjeeh','Maslak preference','مسلک کی ترجیح')+'</label>'+pickBtn('jf-maslak',F.maslak||'',L('Chunein','Choose','منتخب کریں'));
+  h+='<label class="fl">'+L('Tafseel','Details','تفصیل')+'</label><textarea id="jf-detail" placeholder="'+L('Kaam ki tafseel, auqaat, chhutti waghera','Work details, timings, leave etc.','کام کی تفصیل، اوقات، چھٹی وغیرہ')+'">'+esc(k.detail||'')+'</textarea>';
+  h+='<label class="fl">'+L('Darkhwast ki aakhri tareekh','Application deadline','درخواست کی آخری تاریخ')+'</label><input id="jf-last" type="date" value="'+esc(k.last||'')+'" min="'+todayYMD()+'">';
+  h+='<label class="fl">'+L('Committee rabta naam','Committee contact name','کمیٹی کے رابطے کا نام')+' <span class="req">*</span></label><input id="jf-cname" value="'+esc(k.cname||'')+'">';
+  h+='<label class="fl">'+L('Committee mobile number','Committee mobile number','کمیٹی موبائل نمبر')+' <span class="req">*</span></label><input id="jf-cmob" inputmode="tel" value="'+esc(k.cmob||'')+'"><div class="hint">'+L('Ye number sirf admin ko nazar aata hai, app par kabhi zahir nahi hota.','This number is visible only to admin, never shown in the app.','یہ نمبر صرف منتظم کو نظر آتا ہے، ایپ پر کبھی ظاہر نہیں ہوتا۔')+'</div>';
+  h+='</div><button class="green-btn" onclick="submitJob()">'+(F.editId?L('Tabdeeli mehfooz karein','Save changes','تبدیلی محفوظ کریں'):L('Nokri shaya karein','Submit job','نوکری شائع کریں'))+'</button>';
+  openSheet(h);
+}
+async function submitJob(){
+  const g=id=>document.getElementById(id).value.trim();
+  const org=g('jf-org');const salMin=Number(g('jf-salmin').replace(/[^0-9]/g,''))||0;let salMax=Number(g('jf-salmax').replace(/[^0-9]/g,''))||0;
+  if(!F.role){toast(L('Ohda chunein.','Choose a role.','عہدہ منتخب کریں۔'));return}
+  if(!org){toast(L('Masjid/Madrasa ka naam likhein.','Enter the masjid/madrasa name.','مسجد/مدرسے کا نام لکھیں۔'));return}
+  if(!F.city){toast(L('Sheher chunein.','Choose a city.','شہر منتخب کریں۔'));return}
+  if(!salMin){toast(L('Tankhwah likhna lazmi hai.','Salary is required.','تنخواہ لکھنا لازمی ہے۔'));return}
+  if(salMax&&salMax<salMin){toast(L('Zyada se zyada tankhwah kam az kam tankhwah se zyada honi chahiye.','Maximum salary must be higher than minimum.','زیادہ سے زیادہ تنخواہ کم از کم تنخواہ سے زیادہ ہونی چاہیے۔'));return}
+  const cname=g('jf-cname');const cmob=normMobile(g('jf-cmob'));
+  if(!cname||!validMobile(cmob)){toast(L('Committee ka naam aur sahi mobile number likhein.','Enter committee name and a valid mobile number.','کمیٹی کا نام اور صحیح موبائل نمبر لکھیں۔'));return}
+  const m=me();
+  const data={role:F.role,orgName:org,orgType:F.orgType,city:F.city,areaDetail:g('jf-area'),salMin:salMin,salMax:salMax||salMin,rehaish:!!F.rehaish,khana:!!F.khana,reqHifz:!!F.reqHifz,reqTajweed:!!F.reqTajweed,reqTaleem:F.reqTaleem||'',reqTajurba:g('jf-taj'),maslak:F.maslak||'',detail:g('jf-detail'),lastDate:g('jf-last'),contactName:cname,contactMobile:cmob};
+  if(F.editId){
+    const j=S.jobs[F.editId];if(!j)return;
+    Object.assign(j,data);
+    if(fbReady){try{await fb.db.collection('jobs').doc(j.id).set(pubJob(j));await fb.db.collection('privateJobs').doc(j.id).set({contactName:cname,contactMobile:cmob,numayanFeesSentAt:j.numayanFeesSentAt||0})}catch(e){fbErr(e);return}}
+    save();closeSheet();toast(L('Nokri taza ho gayi.','Job updated.','نوکری تازہ ہو گئی۔'));render();return;
+  }
+  const j=Object.assign({id:uid(),accountId:m.id,status:'pending',numayanUntil:0,badges:{masjid:false},created:Date.now(),expiresAt:Date.now()+(S.settings.jobDays||30)*86400000},data);
+  if(fbReady){try{await fb.db.collection('jobs').doc(j.id).set(pubJob(j));await fb.db.collection('privateJobs').doc(j.id).set({contactName:cname,contactMobile:cmob,numayanFeesSentAt:0})}catch(e){fbErr(e);return}}
+  S.jobs[j.id]=j;save();closeSheet();
+  toast(L('Nokri jama ho gayi! Admin check karke aap ko bata de ga.','Job submitted! Admin will check and let you know.','نوکری جمع ہو گئی! منتظم جانچ کر کے آپ کو بتا دے گا۔'));
+  go('profile');
+}
+async function renewJob(id){
+  const j=S.jobs[id];if(!j)return;
+  j.expiresAt=Date.now()+(S.settings.jobDays||30)*86400000;if(j.status==='expired')j.status='active';
+  if(fbReady){try{await fb.db.collection('jobs').doc(j.id).update({expiresAt:j.expiresAt,status:j.status})}catch(e){fbErr(e);return}}
+  save();toast(L('Job renew ho gayi — ab '+(S.settings.jobDays||30)+' din aur chalegi.','Job renewed — it will run '+(S.settings.jobDays||30)+' more days.','نوکری تجدید ہو گئی — اب '+(S.settings.jobDays||30)+' دن اور چلے گی۔'));render();
+}
+function openNumayanFees(id){
+  const j=S.jobs[id];if(!j)return;
+  F={numayanJobId:id};
+  let h='<h2>'+L('Job Numayan karein','Feature this job','نوکری نمایاں کریں')+'</h2><div class="sub2">'+esc(roleLabel(j.role))+' — '+esc(j.orgName)+'</div>';
+  h+='<div class="fee-card"><h4>'+L('Numayan job','Featured job','نمایاں نوکری')+'</h4><div class="price">'+fmtRs(S.settings.numayanFee)+'</div><p>'+L('Job '+(S.settings.numayanDays)+' din tak sab se oopar sunehray nishan ke saath nazar aayegi. Fees Easypaisa/JazzCash <b>03442805977</b> par bhejein, phir neeche wala button dabayein. Admin fees tasdeeq karke Numayan kar de ga.','Your job will stay on top with a gold badge for '+(S.settings.numayanDays)+' days. Send the fee to Easypaisa/JazzCash <b>03442805977</b>, then tap the button below. Admin will feature it after confirming the fee.','نوکری '+(S.settings.numayanDays)+' دن تک سب سے اوپر سنہرے نشان کے ساتھ نظر آئے گی۔ فیس Easypaisa/JazzCash <b>03442805977</b> پر بھیجیں، پھر نیچے والا بٹن دبائیں۔ ایڈمن فیس تصدیق کر کے نمایاں کر دے گا۔')+'</p></div>';
+  h+='<button class="gold-btn" onclick="numayanFeesSent()">'+L('Fees bhej di hai','I have sent the fee','فیس بھیج دی ہے')+'</button>';
+  openSheet(h);
+}
+async function numayanFeesSent(){
+  const j=S.jobs[F.numayanJobId];if(!j)return;
+  j.numayanFeesSentAt=Date.now();
+  if(fbReady){try{await fb.db.collection('privateJobs').doc(j.id).set({contactName:j.contactName||'',contactMobile:j.contactMobile||'',numayanFeesSentAt:j.numayanFeesSentAt})}catch(e){fbErr(e);return}}
+  save();closeSheet();toast(L('Shukriya! Admin fees tasdeeq karke job Numayan kar de ga.','Thank you! Admin will feature the job after confirming the fee.','شکریہ! منتظم فیس تصدیق کر کے نوکری نمایاں کر دے گا۔'));render();
+}
+
+/* ===== Rishte ===== */
+let RF={gender:'',qual:'',city:'',q:''};
+function rishteHTML(){
+  let h='<div class="sec"><h2>'+ICN.rings+L('Rishte','Matches','رشتے')+'</h2></div>';
+  h+='<div class="searchbar" style="margin:10px 16px 0"><input id="rq" value="'+esc(RF.q||'')+'" placeholder="'+L('Taleem, pesha ya sheher search karein…','Search education, profession or city…','تعلیم، پیشہ یا شہر تلاش کریں…')+'" onkeydown="if(event.key===\'Enter\'){RF.q=this.value.trim();render()}"><button onclick="RF.q=document.getElementById(\'rq\').value.trim();render()">'+ICN.search+'</button></div>';
+  h+='<div class="filters"><button class="chip'+(!RF.gender?' active':'')+'" onclick="RF.gender=\'\';render()">'+L('Sab','All','سب')+'</button><button class="chip'+(RF.gender==='m'?' active':'')+'" onclick="RF.gender=\'m\';render()">'+L('Larke','Boys','لڑکے')+'</button><button class="chip'+(RF.gender==='f'?' active':'')+'" onclick="RF.gender=\'f\';render()">'+L('Larkiyan','Girls','لڑکیاں')+'</button><button class="chip'+(RF.qual==='hafiz'?' active':'')+'" onclick="RF.qual=RF.qual===\'hafiz\'?\'\':\'hafiz\';render()">'+L('Hafiz/Hafiza','Hafiz/Hafiza','حافظ/حافظہ')+'</button><button class="chip'+(RF.qual==='alim'?' active':'')+'" onclick="RF.qual=RF.qual===\'alim\'?\'\':\'alim\';render()">'+L('Alim/Alima','Alim/Alima','عالم/عالمہ')+'</button></div>';
+  h+='<div style="padding:10px 16px 0"><button class="pickbtn'+(RF.city?'':' ph')+'" onclick="openPicker(\''+L('Sheher chunein','Choose city','شہر منتخب کریں')+'\',[\''+L('Sab sheher','All cities','سب شہر')+'\'].concat(cityList().map(cityLabel)),RF.city?cityLabel(RF.city):\''+L('Sab sheher','All cities','سب شہر')+'\',v=>{RF.city=(v===\''+L('Sab sheher','All cities','سب شہر')+'\')?\'\':cityFromLabel(v);render()})"><span>'+ICN.pin+' '+esc(RF.city?cityLabel(RF.city):L('Sab sheher','All cities','سب شہر'))+'</span><span>▾</span></button></div>';
+  let list=allProfiles();
+  if(RF.q){const q=RF.q.toLowerCase();list=list.filter(p=>((p.taleem||'')+' '+(p.profession||'')+' '+cityLabel(p.city)+' '+(p.maslak||'')).toLowerCase().includes(q))}
+  if(RF.gender)list=list.filter(p=>p.gender===RF.gender);
+  if(RF.qual==='hafiz')list=list.filter(p=>p.hifz);
+  if(RF.qual==='alim')list=list.filter(p=>/Dars-e-Nizami/.test(p.taleem||''));
+  if(RF.city)list=list.filter(p=>p.city===RF.city);
+  const myp=myProfile();
+  if(myp)list=list.filter(p=>p.id!==myp.id);
+  h+='<div class="cards">'+(list.length?list.map(profileCard).join(''):emptyBox(ICN.rings,L('Is filter mein koi profile nahi mili.','No profiles match this filter.','اس فلٹر میں کوئی پروفائل نہیں ملی۔')))+'</div>';
+  h+='<div class="note-card">'+L('<b>Parday ka usool:</b> Larkiyon ki photo aur naam zahir nahi hota. Rabta sirf admin aur wali ke zariye hota hai — seedhi chat nahi hai.','<b>Modesty rule:</b> Girls\' photos and names are never shown. Contact happens only through admin and wali — there is no direct chat.','<b>پردے کا اصول:</b> لڑکیوں کی تصویر اور نام ظاہر نہیں ہوتا۔ رابطہ صرف منتظم اور ولی کے ذریعے ہوتا ہے — براہِ راست بات چیت نہیں ہے۔')+'</div>';
+  h+=footerHTML();return h;
+}
+function openProfile(id){
+  const p=findProfile(id);if(!p)return;
+  const myp=myProfile();const m=me();
+  const sent=myp&&Object.values(S.requests).some(r=>r.fromProfileId===myp.id&&r.toProfileId===p.id);
+  let h='<div class="detail-hero"><div class="avatar '+(p.gender==='f'?'girl':'boy')+'">'+avatarHTML(p)+'</div><h2>'+esc(displayName(p))+'</h2><p>'+(p.gender==='f'?L('Larki','Girl','لڑکی'):L('Larka','Boy','لڑکا'))+' · '+esc(cityLabel(p.city))+(p.demo?' · '+L('Namoona profile','Sample profile','نمونہ پروفائل'):'')+'</p><div class="badges" style="justify-content:center;margin-top:8px">'+badgesHTML(p)+'</div></div>';
+  h+='<div class="rows">';
+  h+='<div class="row"><span class="k">'+L('Umar','Age','عمر')+'</span><span class="v">'+esc(p.age)+' '+L('saal','years','سال')+'</span></div>';
+  if(p.height)h+='<div class="row"><span class="k">'+L('Qad','Height','قد')+'</span><span class="v">'+esc(p.height)+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Taleem','Education','تعلیم')+'</span><span class="v">'+esc(p.taleem||'')+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Hifz-e-Quran','Hifz-e-Quran','حفظِ قرآن')+'</span><span class="v">'+(p.hifz?L('Hafiz/Hafiza hai','Hafiz/Hafiza','حافظ/حافظہ ہے'):L('Nahi','No','نہیں'))+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Pesha','Profession','پیشہ')+'</span><span class="v">'+esc(p.profession||'')+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Azwaaji halat','Marital status','ازدواجی حالت')+'</span><span class="v">'+esc(p.marital||'')+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Maslak','Maslak','مسلک')+'</span><span class="v">'+esc(p.maslak||'')+'</span></div>';
+  h+='<div class="row"><span class="k">'+L('Sheher','City','شہر')+'</span><span class="v">'+esc(cityLabel(p.city))+'</span></div>';
+  if(p.fatherProf)h+='<div class="row"><span class="k">'+L('Walid ka pesha','Father\'s profession','والد کا پیشہ')+'</span><span class="v">'+esc(p.fatherProf)+'</span></div>';
+  if(p.siblings)h+='<div class="row"><span class="k">'+L('Bhai behen','Siblings','بھائی بہن')+'</span><span class="v">'+esc(p.siblings)+'</span></div>';
+  if(p.home)h+='<div class="row"><span class="k">'+L('Rehaish','Residence','رہائش')+'</span><span class="v">'+esc(p.home)+'</span></div>';
+  h+='</div>';
+  if(p.about)h+='<div class="note-card"><b>'+L('Apne baare mein:','About:','اپنے بارے میں:')+'</b> '+esc(p.about)+'</div>';
+  if(p.req)h+='<div class="note-card"><b>'+L('Matlooba rishta:','Looking for:','مطلوبہ رشتہ:')+'</b> '+esc(p.req)+'</div>';
+  h+='<div class="note-card">'+L('Rabta sirf <b>admin aur wali</b> ke zariye hota hai. Number kabhi zahir nahi hota. Darkhwast pehle admin ke paas jati hai; dono taraf ki tasdeeq ke baad wali se baat hoti hai.','Contact happens only through <b>admin and wali</b>. Numbers are never shown. Your request goes to admin first; after both sides are verified, the wali is contacted.','رابطہ صرف <b>منتظم اور ولی</b> کے ذریعے ہوتا ہے۔ نمبر کبھی ظاہر نہیں ہوتا۔ درخواست پہلے منتظم کے پاس جاتی ہے؛ دونوں طرف کی تصدیق کے بعد ولی سے بات ہوتی ہے۔')+'</div>';
+  if(p.demo)h+='<button class="gold-btn" onclick="openSignup()">'+L('Darkhwast ke liye account banayein','Create an account to send a request','درخواست کے لیے اکاؤنٹ بنائیں')+'</button>';
+  else if(!m)h+='<button class="gold-btn" onclick="openLogin()">'+L('Darkhwast ke liye login karein','Log in to send a request','درخواست کے لیے لاگ اِن کریں')+'</button>';
+  else if(myp&&myp.id===p.id)h+='<button class="gold-btn" onclick="openMyProfile()">'+L('Apni profile tabdeel karein','Edit your profile','اپنی پروفائل تبدیل کریں')+'</button>';
+  else if(sent)h+='<div class="note-card" style="text-align:center"><b>'+L('Darkhwast bhej di gayi hai','Request sent','درخواست بھیج دی گئی ہے')+'</b></div>';
+  else if(myp&&myp.status==='active')h+='<button class="gold-btn" onclick="sendDarkhwast(\''+p.id+'\')">'+L('Darkhwast bhejein','Send request','درخواست بھیجیں')+'</button>';
+  else h+='<div class="note-card" style="text-align:center">'+L('Darkhwast ke liye pehle apni profile mukammal aur active karein (Profile tab dekhein).','To send a request, first complete and activate your own profile (see Profile tab).','درخواست کے لیے پہلے اپنی پروفائل مکمل اور فعال کریں (پروفائل والے حصے میں دیکھیں)۔')+'</div>';
+  if(!p.demo&&(!myp||myp.id!==p.id))h+='<button class="danger-btn" onclick="reportTarget(\'profile\',\''+p.id+'\')">⚠ '+L('Report karein','Report','رپورٹ کریں')+'</button>';
+  openSheet(h);
+}
+async function sendDarkhwast(toId){
+  const myp=myProfile();if(!myp)return;
+  const r={id:uid(),fromProfileId:myp.id,toProfileId:toId,status:'pending',created:Date.now()};
+  if(fbReady){try{await fb.db.collection('requests').doc(r.id).set(r)}catch(e){fbErr(e);return}}
+  S.requests[r.id]=r;save();closeSheet();
+  toast(L('Darkhwast bhej di gayi! Admin tasdeeq ke baad wali se rabta karega.','Request sent! Admin will contact the wali after verification.','درخواست بھیج دی گئی! منتظم تصدیق کے بعد ولی سے رابطہ کرے گا۔'));
+  render();
+}
+function reportTarget(kind,id){
+  const m=me();if(!m){openLogin();return}
+  F={reportKind:kind,reportId:id,reportReason:''};
+  const reasons=[L('Jhooti maloomat','False information','جھوٹی معلومات'),L('Paisay maange gaye','Asked for money','پیسے مانگے گئے'),L('Ghalat bartao','Bad behaviour','غلط برتاؤ'),L('Koi aur wajah','Other reason','کوئی اور وجہ')];
+  let h='<h2>'+L('Report karein','Report','رپورٹ کریں')+'</h2><div class="sub2">'+L('Report admin ko jati hai. Aap ka naam doosri taraf ko nahi bataya jata.','The report goes to admin. Your name is not shared with the other side.','رپورٹ منتظم کو جاتی ہے۔ آپ کا نام دوسری طرف کو نہیں بتایا جاتا۔')+'</div><div style="margin-top:8px">'+reasons.map(r=>'<button class="pickopt" onclick="F.reportReason=this.getAttribute(\'data-v\');document.querySelectorAll(\'.pickopt\').forEach(e=>e.classList.remove(\'on\'));this.classList.add(\'on\')" data-v="'+esc(r)+'">'+esc(r)+'</button>').join('')+'</div><div class="form"><label class="fl">'+L('Tafseel (agar hai)','Details (optional)','تفصیل (اگر ہو)')+'</label><textarea id="rp-detail"></textarea></div><button class="danger-btn" onclick="submitReport()">'+L('Report bhejein','Send report','رپورٹ بھیجیں')+'</button>';
+  openSheet(h);
+}
+async function submitReport(){
+  if(!F.reportReason){toast(L('Wajah chunein.','Choose a reason.','وجہ منتخب کریں۔'));return}
+  const r={id:uid(),kind:F.reportKind,targetId:F.reportId,fromAccountId:meId,reason:F.reportReason,detail:document.getElementById('rp-detail').value.trim(),status:'open',created:Date.now()};
+  if(fbReady){try{await fb.db.collection('reports').doc(r.id).set(r)}catch(e){fbErr(e);return}}
+  S.reports[r.id]=r;save();closeSheet();
+  toast(L('Report bhej di gayi. Admin jald dekhega.','Report sent. Admin will review it soon.','رپورٹ بھیج دی گئی۔ منتظم جلد دیکھے گا۔'));
+}
+
+/* ===== Profile tab ===== */
+function statusPill(st){const map={active:['st-active',L('Active','Active','فعال')],pending:['st-pending',L('Tasdeeq baqi','Awaiting verification','تصدیق باقی')],pending_fees:['st-pending',L('Fees baqi','Fee pending','فیس باقی')],fees_sent:['st-pending',L('Fees bheji gayi — tasdeeq baqi','Fee sent — awaiting confirmation','فیس بھیجی گئی — تصدیق باقی')],rejected:['st-rejected',L('Mustarad','Rejected','مسترد')],expired:['st-expired',L('Muddat khatam','Expired','مدت ختم')],forwarded:['st-active',L('Aage bhej di gayi','Forwarded','آگے بھیج دی گئی')]};const x=map[st]||['st-pending',st];return '<span class="status-pill '+x[0]+'">'+x[1]+'</span>'}
+
+function installCardHTML(){try{if(window.AndroidBridge)return'';if(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)return'';if(navigator.standalone)return''}catch(e){}
+function st(n,t){return '<div style="display:flex;gap:10px;margin-top:8px;font-size:13px;line-height:1.55"><b style="flex:none;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#F2CE6B,#C9A227);color:#4a3503;text-align:center;line-height:22px;font-size:12px">'+n+'</b><span>'+t+'</span></div>'}
+return '<div id="installcard" style="margin:14px 16px 0;background:linear-gradient(150deg,#0B4D38,#0E7A5C);border-radius:14px;padding:15px;color:#fff;text-align:start">'
++'<div style="font-weight:800;font-size:16px">📲 '+L('App home screen par lagayein','Put the app on your home screen','ایپ ہوم اسکرین پر لگائیں')+'</div>'
++'<div style="font-size:12.5px;color:#DFF7EA;margin:4px 0 6px">'+L('Sirf 3 qadam — app ka icon home screen par aa jayega:','Just 3 steps — the app icon will appear on your home screen:','صرف 3 قدم — ایپ کا آئیکن ہوم اسکرین پر آ جائے گا:')+'</div>'
++st(1,L('Browser ke oopar <b>⋮ menu</b> par tap karein','Tap the <b>⋮ menu</b> at the top of your browser','براؤزر کے اوپر <b>⋮ مینیو</b> پر ٹیپ کریں'))
++st(2,L('<b>&quot;Add to Home screen&quot;</b> ya <b>&quot;Install app&quot;</b> chunein','Choose <b>&quot;Add to Home screen&quot;</b> or <b>&quot;Install app&quot;</b>','<b>&quot;Add to Home screen&quot;</b> یا <b>&quot;Install app&quot;</b> منتخب کریں'))
++st(3,L('<b>Add / Install</b> dabayein — ho gaya!','Tap <b>Add / Install</b> — done!','<b>Add / Install</b> دبائیں — ہو گیا!'))
++'<button onclick="installAppNow()" style="margin-top:13px;width:100%;background:linear-gradient(135deg,#F2CE6B,#C9A227);color:#4a3503;border:0;font-weight:800;font-size:14px;padding:12px;border-radius:10px;cursor:pointer">'+L('Home screen par lagayein','Add to home screen','ہوم اسکرین پر لگائیں')+'</button></div>'}
+function installAppNow(){var d=window.__deferredInstall;if(d){d.prompt();if(d.userChoice)d.userChoice.then(function(){window.__deferredInstall=null;if(typeof render==='function')render()})}else if(typeof toast==='function'){toast(L('Browser ke ⋮ menu se "Add to Home screen" chunein','Choose "Add to Home screen" from the browser ⋮ menu','براؤزر کے ⋮ مینیو سے "Add to Home screen" منتخب کریں'))}}
+
+function profileHTML(){
+  const m=me();
+  let h='<div class="sec"><h2>'+ICN.user+L('Profile','Profile','پروفائل')+'</h2></div>';
+  h+=installCardHTML();
+  if(!m){
+    h+='<div class="acct-card"><div class="nm">'+L('Mehman','Guest','مہمان')+'</div><div class="sm">'+L('Aap jobs aur profiles dekh sakte hain. Darkhwast, nokri shaya karne ya rishta darkhwast ke liye account banayein.','You can browse jobs and profiles. Create an account to apply, post a job, or send a request.','آپ نوکریاں اور پروفائل دیکھ سکتے ہیں۔ درخواست، نوکری لگانے یا رشتہ درخواست کے لیے اکاؤنٹ بنائیں۔')+'</div></div>';
+    h+='<button class="green-btn" onclick="openSignup()">'+L('Naya account banayein','Create new account','نیا اکاؤنٹ بنائیں')+'</button>';
+    h+='<button class="ghost-btn" onclick="openLogin()">'+L('Login karein','Log in','لاگ اِن کریں')+'</button>';
+  }else{
+    const typeLbl=m.type==='committee'?L('Masjid/Madrasa Committee','Masjid/Madrasa Committee','مسجد/مدرسہ کمیٹی'):m.type==='wali'?L('Wali account','Wali account','ولی اکاؤنٹ'):L('Aalim/Hafiz account','Aalim/Hafiz account','عالم/حافظ اکاؤنٹ');
+    h+='<div class="acct-card"><div class="nm">'+esc(m.type==='committee'?(m.orgName||m.name):m.name)+'</div><div class="sm">'+typeLbl+' · '+esc(m.mobile)+'</div></div>';
+    if(m.type==='committee'){
+      const myJobs=Object.values(S.jobs).filter(j=>j.accountId===m.id).sort((a,b)=>b.created-a.created);
+      h+='<div class="sec"><h2>'+ICN.mosque+L('Meri Jobs','My Jobs','میری نوکریاں')+'</h2><button onclick="openJobForm()">+ '+L('Nokri shaya karein','Post job','نوکری شائع کریں')+'</button></div>';
+      if(!myJobs.length)h+='<div class="cards">'+emptyBox(ICN.mosque,L('Abhi koi job nahi lagayi.','No jobs posted yet.','ابھی کوئی نوکری نہیں لگائی۔'))+'</div>';
+      myJobs.forEach(j=>{
+        const exp=jobExpired(j);const st=exp?'expired':j.status;
+        const apps=Object.values(S.applications).filter(a=>a.jobId===j.id&&a.status==='forwarded');
+        h+='<div class="list-item"><div class="t">'+esc(roleLabel(j.role))+' — '+esc(j.orgName)+'</div><div class="d">'+esc(cityLabel(j.city))+' · '+fmtRs(j.salMin)+(j.salMax&&j.salMax!==j.salMin?' – '+fmtRs(j.salMax):'')+(jobNumayan(j)?' · ★ '+L('Numayan','Featured','نمایاں')+' ('+daysLeft(j.numayanUntil)+' '+L('din baqi','days left','دن باقی')+')':'')+(j.numayanFeesSentAt&&!jobNumayan(j)?' · '+L('Numayan fees tasdeeq baqi','Featured fee awaiting confirmation','نمایاں فیس تصدیق باقی'):'')+'</div>'+statusPill(st);
+        h+='<div class="mini-btns"><button class="mini" onclick="openJob(\''+j.id+'\')">'+L('Dekhein','View','دیکھیں')+'</button><button class="mini" onclick="openJobForm(\''+j.id+'\')">'+L('Edit','Edit','تبدیل')+'</button>'+(exp?'<button class="mini solid" onclick="renewJob(\''+j.id+'\')">'+L('Tajdeed karein','Renew','تجدید کریں')+'</button>':'')+(j.status==='active'&&!jobNumayan(j)?'<button class="mini gold" onclick="openNumayanFees(\''+j.id+'\')">★ '+L('Numayan karein','Feature','نمایاں کریں')+'</button>':'')+'</div>';
+        if(apps.length){h+='<div class="d" style="margin-top:8px"><b>'+L('Applications (admin ki tasdeeq ke baad):','Applications (after admin verification):','درخواستیں (منتظم تصدیق کے بعد):')+'</b></div>'+apps.map(a=>'<div class="d" style="margin-top:4px">• <b>'+esc(a.name)+'</b> — '+esc(a.mobile)+(a.taleem?' · '+esc(a.taleem):'')+(a.tajurba?' · '+esc(a.tajurba):'')+(a.message?'<br>'+esc(a.message):'')+'</div>').join('')}
+        h+='</div>';
+      });
+    }
+    if(m.type!=='committee'){
+      const p=myProfile();
+      h+='<div class="sec"><h2>'+ICN.rings+L('Meri Rishta Profile','My Match Profile','میری رشتہ پروفائل')+'</h2></div>';
+      if(!p){
+        h+='<div class="cards">'+emptyBox(ICN.rings,L('Profile abhi mukammal nahi hai.','Your profile is not complete yet.','پروفائل ابھی مکمل نہیں ہے۔'))+'</div><button class="gold-btn" onclick="openMyProfile()">'+L('Profile mukammal karein','Complete profile','پروفائل مکمل کریں')+'</button>';
+      }else{
+        h+='<div class="list-item"><div class="t">'+esc(displayName(p))+'</div><div class="d">'+esc(p.taleem||'')+' · '+esc(cityLabel(p.city))+'</div>'+statusPill(p.status)+'<div class="badges">'+badgesHTML(p)+'</div>';
+        if(p.status==='pending_fees')h+='<div class="d" style="margin-top:6px">'+L('Profile zahir karne ke liye fees '+fmtRs(S.settings.profileFee)+' Easypaisa/JazzCash <b>03442805977</b> par bhejein, phir fees wala button dabayein.','To make your profile visible, send the fee '+fmtRs(S.settings.profileFee)+' to Easypaisa/JazzCash <b>03442805977</b>, then tap the fee button.','پروفائل ظاہر کرنے کے لیے فیس '+fmtRs(S.settings.profileFee)+' Easypaisa/JazzCash <b>03442805977</b> پر بھیجیں، پھر فیس والا بٹن دبائیں۔')+'</div><div class="mini-btns"><button class="mini gold" onclick="feesSent()">'+L('Fees bhej di hai','I have sent the fee','فیس بھیج دی ہے')+'</button></div>';
+        if(p.status==='fees_sent')h+='<div class="d" style="margin-top:6px">'+L('Fees ki tasdeeq baqi hai. Admin tasdeeq karke profile active kar de ga.','Fee confirmation is pending. Admin will activate your profile after confirming.','فیس کی تصدیق باقی ہے۔ منتظم تصدیق کر کے پروفائل فعال کر دے گا۔')+'</div>';
+        h+='<div class="mini-btns"><button class="mini" onclick="openProfile(\''+p.id+'\')">'+L('Dekhein','View','دیکھیں')+'</button><button class="mini" onclick="openMyProfile()">'+L('Edit','Edit','تبدیل')+'</button></div></div>';
+      }
+      if(m.type==='aalim'){
+        const myApps=Object.values(S.applications).filter(a=>a.accountId===m.id).sort((a,b)=>b.created-a.created);
+        h+='<div class="sec"><h2>'+ICN.mail+L('Meri Nokri Darkhwastein','My Job Applications','میری نوکری کی درخواستیں')+'</h2></div>';
+        if(!myApps.length)h+='<div class="cards">'+emptyBox(ICN.mail,L('Abhi kisi job ke liye apply nahi kiya.','You have not applied for any job yet.','ابھی کسی نوکری کے لیے درخواست نہیں دی۔'))+'</div>';
+        myApps.forEach(a=>{const j=findJob(a.jobId);h+='<div class="list-item"><div class="t">'+(j?esc(roleLabel(j.role))+' — '+esc(j.orgName):L('Job','Job','نوکری'))+'</div><div class="d">'+(j?esc(cityLabel(j.city)):'')+'</div>'+statusPill(a.status)+'</div>'});
+      }
+      if(p){
+        const sent=Object.values(S.requests).filter(r=>r.fromProfileId===p.id);
+        const recv=Object.values(S.requests).filter(r=>r.toProfileId===p.id);
+        h+='<div class="sec"><h2>'+ICN.heart+L('Darkhwastein','Requests','درخواستیں')+'</h2></div>';
+        if(!sent.length&&!recv.length)h+='<div class="cards">'+emptyBox(ICN.heart,L('Abhi koi darkhwast nahi hai.','No requests yet.','ابھی کوئی درخواست نہیں ہے۔'))+'</div>';
+        sent.forEach(r=>{const t=findProfile(r.toProfileId);h+='<div class="list-item"><div class="t">'+L('Bheji gayi','Sent','بھیجی گئی')+': '+esc(t?displayName(t):'—')+'</div>'+statusPill(r.status)+'</div>'});
+        recv.forEach(r=>{const t=findProfile(r.fromProfileId);h+='<div class="list-item"><div class="t">'+L('Aayi hui','Received','آئی ہوئی')+': '+esc(t?displayName(t):'—')+'</div><div class="d">'+L('Admin tasdeeq ke baad wali se rabta karega.','Admin will contact the wali after verification.','منتظم تصدیق کے بعد ولی سے رابطہ کرے گا۔')+'</div>'+statusPill(r.status)+'</div>'});
+      }
+    }
+    h+='<button class="ghost-btn" onclick="logout()">'+L('Logout','Log out','لاگ آؤٹ')+'</button>';
+  }
+  h+='<div class="sec"><h2>'+ICN.info+L('Maloomat','Information','معلومات')+'</h2></div>';
+  h+='<button class="ghost-btn" onclick="openFees()">'+ICN.wallet+' '+L('Fees ki tafseel','Fee details','فیس کی تفصیل')+'</button>';
+  h+='<button class="ghost-btn" onclick="openUsool()">'+ICN.scroll+' '+L('Usool-o-Zawabit','Rules','اصول و ضوابط')+'</button>';
+  h+='<button class="ghost-btn" onclick="inviteFriends()">'+ICN.users+' '+L('Doston ko bulayein','Invite Friends','دوستوں کو بلائیں')+'</button>'; /* v1.2.1: WhatsApp rabta button ki jagah Invite Friends; footer WhatsApp rabta barqarar */
+  h+=footerHTML();return h;
+}
+async function logout(){if(fbReady&&fbUser){try{await fb.auth.signOut()}catch(e){}}setMe(null);if(!fbReady)save();toast(L('Logout ho gaya.','Logged out.','لاگ آؤٹ ہو گیا۔'));go('home')}
+
+/* ===== Usool & Fees ===== */
+function usoolList(){return[
+L('Admin har job aur profile ko check karta hai. Jhooti maloomat par account band kar diya jaye ga.','Admin checks every job and profile. False information will get the account blocked.','منتظم ہر نوکری اور پروفائل کو جانچتا ہے۔ جھوٹی معلومات پر اکاؤنٹ بند کر دیا جائے گا۔'),
+L('Kisi ka mobile number app par zahir nahi hota. Rabta sirf admin aur wali ke zariye hota hai.','No one\'s mobile number is shown in the app. Contact happens only through admin and wali.','کسی کا موبائل نمبر ایپ پر ظاہر نہیں ہوتا۔ رابطہ صرف منتظم اور ولی کے ذریعے ہوتا ہے۔'),
+L('Larkiyon ki photo bilkul nahi lagti aur un ka naam bhi zahir nahi hota.','Girls\' photos are never uploaded and their names are never shown.','لڑکیوں کی تصویر بالکل نہیں لگتی اور ان کا نام بھی ظاہر نہیں ہوتا۔'),
+L('Job ke liye darkhwast bilkul muft hai. Jo job ke badle paisay mange, usay foran report karein.','Applying for jobs is completely free. Report anyone who asks for money in exchange for a job.','نوکری کے لیے درخواست بالکل مفت ہے۔ جو نوکری کے بدلے پیسے مانگے، اسے فوراً رپورٹ کریں۔'),
+L('Tankhwah likhe baghair job zahir nahi hoti. Committee ki tasdeeq admin phone par karta hai.','Jobs without salary are not shown. Admin verifies committees by phone.','تنخواہ لکھے بغیر نوکری شائع نہیں ہوتی۔ کمیٹی کی تصدیق منتظم فون پر کرتا ہے۔'),
+L('Rishta profile ki fees sirf ek dafa hai. Fees ke baghair profile zahir nahi hoti.','The match profile fee is one-time only. Profiles are not shown without the fee.','رشتہ پروفائل کی فیس صرف ایک دفعہ ہے۔ فیس کے بغیر پروفائل شائع نہیں ہوتی۔'),
+L('Sanad aur hifz ki tasdeeq admin karta hai. Tasdeeq ke baad hi nishan milta hai.','Admin verifies sanad and hifz. Badges are given only after verification.','سند اور حفظ کی تصدیق منتظم کرتا ہے۔ تصدیق کے بعد ہی نشان ملتا ہے۔'),
+L('Seedhi chat nahi hai. Darkhwast pehle admin ke paas jati hai, phir wali se baat hoti hai.','There is no direct chat. Requests go to admin first, then the wali is contacted.','براہِ راست بات چیت نہیں ہے۔ درخواست پہلے منتظم کے پاس جاتی ہے، پھر ولی سے بات ہوتی ہے۔'),
+L('Kisi se badtameezi ya ghalat paigham par account band kar diya jaye ga.','Misbehaviour or inappropriate messages will get the account blocked.','کسی سے بدتمیزی یا غلط پیغام پر اکاؤنٹ بند کر دیا جائے گا۔'),
+L('Fees Easypaisa/JazzCash 03442805977 par hi bhejein. Kisi aur number par fees na bhejein.','Send fees only to Easypaisa/JazzCash 03442805977. Never send fees to any other number.','فیس Easypaisa/JazzCash 03442805977 پر ہی بھیجیں۔ کسی اور نمبر پر فیس نہ بھیجیں۔')]}
+function openUsool(){openSheet('<h2>'+L('Usool-o-Zawabit','Rules','اصول و ضوابط')+'</h2><div class="usool"><ul>'+usoolList().map(u=>'<li>'+esc(u)+'</li>').join('')+'</ul></div>')}
+function openFees(){
+  let h='<h2>'+L('Fees ki tafseel','Fee details','فیس کی تفصیل')+'</h2>';
+  h+='<div class="fee-card"><h4>'+L('Rishta profile','Match profile','رشتہ پروفائل')+'</h4><div class="price">'+fmtRs(S.settings.profileFee)+'</div><p>'+L('Ek dafa ki fees. Fees ke baad admin tasdeeq karke profile zahir kar deta hai.','One-time fee. After the fee, admin verifies and makes the profile visible.','ایک دفعہ کی فیس۔ فیس کے بعد منتظم تصدیق کر کے پروفائل ظاہر کر دیتا ہے۔')+'</p></div>';
+  h+='<div class="fee-card"><h4>'+L('Nokri shaya karna aur apply karna','Posting and applying for jobs','نوکری شائع کرنا اور درخواست دینا')+'</h4><div class="price">'+L('Muft','Free','مفت')+'</div><p>'+L('Masjid/madrasa job muft lagata hai aur ulama/huffaz muft apply karte hain. Job ke badle paisay mangne wala dhokay-baz hai — report karein.','Masajid/madaris post jobs free and ulama/huffaz apply free. Anyone asking money for a job is a fraud — report them.','مسجد/مدرسہ نوکری مفت لگاتا ہے اور علماء/حفاظ مفت درخواست دیتے ہیں۔ نوکری کے بدلے پیسے مانگنے والا دھوکے باز ہے — رپورٹ کریں۔')+'</p></div>';
+  h+='<div class="fee-card"><h4>'+L('Numayan job','Featured job','نمایاں نوکری')+'</h4><div class="price">'+fmtRs(S.settings.numayanFee)+' / '+S.settings.numayanDays+' '+L('din','days','دن')+'</div><p>'+L('Job sab se oopar sunehray nishan ke saath nazar aati hai.','The job stays on top with a gold badge.','نوکری سب سے اوپر سنہرے نشان کے ساتھ نظر آتی ہے۔')+'</p></div>';
+  h+='<div class="note-card">'+L('Fees <b>Easypaisa/JazzCash 03442805977</b> par bhejein. Kisi aur number par fees na bhejein. Fees ke baad app mein "Fees bhej di hai" wala button dabayein.','Send fees to <b>Easypaisa/JazzCash 03442805977</b>. Never send fees to any other number. After sending, tap the "I have sent the fee" button in the app.','فیس <b>Easypaisa/JazzCash 03442805977</b> پر بھیجیں۔ کسی اور نمبر پر فیس نہ بھیجیں۔ فیس کے بعد ایپ میں "فیس بھیج دی ہے" والا بٹن دبائیں۔')+'</div>';
+  openSheet(h);
+}
+async function feesSent(){
+  const p=myProfile();if(!p)return;
+  p.status='fees_sent';p.feesSentAt=Date.now();
+  if(fbReady){try{await fb.db.collection('profiles').doc(p.id).update({status:'fees_sent'});await fb.db.collection('privateProfiles').doc(p.id).set({fullName:p.fullName||'',waliName:p.waliName||'',waliMobile:p.waliMobile||'',mobile:p.mobile||'',feesSentAt:p.feesSentAt})}catch(e){fbErr(e);return}}
+  save();toast(L('Shukriya! Admin fees tasdeeq karke profile active kar de ga.','Thank you! Admin will activate your profile after confirming the fee.','شکریہ! منتظم فیس تصدیق کر کے پروفائل فعال کر دے گا۔'));render();
+}
+
+/* ===== Auth ===== */
+function openLogin(){
+  let h='<h2>'+L('Login karein','Log in','لاگ اِن کریں')+'</h2><div class="sub2">'+L('Apna mobile number aur PIN likhein.','Enter your mobile number and PIN.','اپنا موبائل نمبر اور PIN لکھیں۔')+'</div><div class="form">';
+  h+='<label class="fl">'+L('Mobile number','Mobile number','موبائل نمبر')+'</label><input id="li-mob" inputmode="tel" placeholder="03xxxxxxxxx">';
+  h+='<label class="fl">PIN</label><input id="li-pin" type="password" inputmode="numeric" maxlength="6" placeholder="••••">';
+  h+='</div><button class="green-btn" onclick="doLogin()">'+L('Login','Log in','لاگ اِن')+'</button>';
+  h+='<button class="ghost-btn" onclick="openSignup()">'+L('Naya account banayein','Create new account','نیا اکاؤنٹ بنائیں')+'</button>';
+  openSheet(h);
+}
+async function doLogin(){
+  const mob=normMobile(document.getElementById('li-mob').value);
+  const pin=document.getElementById('li-pin').value.trim();
+  if(!validMobile(mob)){toast(L('Sahi mobile number likhein.','Enter a valid mobile number.','صحیح موبائل نمبر لکھیں۔'));return}
+  if(!/^\d{4,6}$/.test(pin)){toast(L('PIN 4 se 6 hindson ka hona chahiye.','PIN must be 4 to 6 digits.','PIN 4 سے 6 ہندسوں کا ہونا چاہیے۔'));return}
+  if(fbReady){
+    try{await fb.auth.signInWithEmailAndPassword(authEmail(mob),pinPassword(pin));closeSheet();toast(L('Khush aamdeed!','Welcome!','خوش آمدید!'))}
+    catch(e){toast(L('Number ya PIN ghalat hai.','Wrong number or PIN.','نمبر یا PIN غلط ہے۔'))}
+    return;
+  }
+  const acc=Object.values(S.accounts).find(a=>a.mobile===mob);
+  if(!acc||acc.pinHash!==hash(pin+'ujr-pin')){toast(L('Number ya PIN ghalat hai.','Wrong number or PIN.','نمبر یا PIN غلط ہے۔'));return}
+  if(acc.blocked){toast(L('Ye account band hai. Admin se rabta karein.','This account is blocked. Contact admin.','یہ اکاؤنٹ بند ہے۔ منتظم سے رابطہ کریں۔'));return}
+  setMe(acc.id);save();closeSheet();toast(L('Khush aamdeed!','Welcome!','خوش آمدید!'));go('profile');
+}
+let SU={type:'aalim'};
+function openSignup(){SU={type:'aalim',_keep:{}};refreshSignup()}
+function refreshSignup(){
+  const val=id=>{const e=document.getElementById(id);return e?e.value:undefined};
+  const keep={};
+  ['su-name','su-mob','su-pin','su-org','su-gname'].forEach(id=>{const v=val(id);if(v!==undefined)keep[id]=v});
+  SU._keep=Object.assign(SU._keep||{},keep);
+  const k=SU._keep;
+  let h='<h2>'+L('Naya account banayein','Create new account','نیا اکاؤنٹ بنائیں')+'</h2><div class="sub2">'+L('Pehle account ki qism chunein.','First choose your account type.','پہلے اکاؤنٹ کی قسم منتخب کریں۔')+'</div><div class="form">';
+  h+='<div class="radio-row"><button class="radio'+(SU.type==='aalim'?' sel':'')+'" onclick="SU.type=\'aalim\';refreshSignup()">🕌<br>'+L('Aalim/Hafiz','Aalim/Hafiz','عالم/حافظ')+'</button><button class="radio'+(SU.type==='wali'?' sel':'')+'" onclick="SU.type=\'wali\';refreshSignup()">👨‍👧<br>'+L('Wali (larki ka profile)','Wali (girl\'s profile)','ولی (لڑکی کا پروفائل)')+'</button><button class="radio'+(SU.type==='committee'?' sel':'')+'" onclick="SU.type=\'committee\';refreshSignup()">🏛️<br>'+L('Masjid/Madrasa Committee','Masjid/Madrasa Committee','مسجد/مدرسہ کمیٹی')+'</button></div>';
+  if(SU.type==='committee'){
+    h+='<label class="fl">'+L('Masjid/Madrasa ka naam','Masjid/Madrasa name','مسجد/مدرسے کا نام')+' <span class="req">*</span></label><input id="su-org" value="'+esc(k['su-org']||'')+'">';
+    h+='<label class="fl">'+L('Rabta shakhs ka naam','Contact person name','رابطے کے شخص کا نام')+' <span class="req">*</span></label><input id="su-name" value="'+esc(k['su-name']||'')+'">';
+  }else if(SU.type==='wali'){
+    h+='<label class="fl">'+L('Wali ka naam (walid/bhai)','Wali name (father/brother)','ولی کا نام (والد/بھائی)')+' <span class="req">*</span></label><input id="su-name" value="'+esc(k['su-name']||'')+'">';
+    h+='<label class="fl">'+L('Larki ka naam (sirf admin ko nazar aaye ga)','Girl\'s name (visible to admin only)','لڑکی کا نام (صرف منتظم کو نظر آئے گا)')+' <span class="req">*</span></label><input id="su-gname" value="'+esc(k['su-gname']||'')+'"><div class="hint">'+L('Larki ka naam app par kabhi zahir nahi hota.','The girl\'s name is never shown in the app.','لڑکی کا نام ایپ پر کبھی ظاہر نہیں ہوتا۔')+'</div>';
+  }else{
+    h+='<label class="fl">'+L('Aap ka naam','Your name','آپ کا نام')+' <span class="req">*</span></label><input id="su-name" value="'+esc(k['su-name']||'')+'">';
+  }
+  h+='<label class="fl">'+L('Mobile number','Mobile number','موبائل نمبر')+' <span class="req">*</span></label><input id="su-mob" inputmode="tel" value="'+esc(k['su-mob']||'')+'" placeholder="03xxxxxxxxx">';
+  h+='<label class="fl">PIN (4-6 '+L('hindse','digits','ہندسے')+') <span class="req">*</span></label><input id="su-pin" type="password" inputmode="numeric" maxlength="6" value="'+esc(k['su-pin']||'')+'"><div class="hint">'+L('PIN yaad rakhein — login ke liye yahi istemal hoga.','Remember your PIN — you will use it to log in.','PIN یاد رکھیں — لاگ اِن کے لیے یہی استعمال ہوگا۔')+'</div>';
+  h+='<div class="checkrow"><input type="checkbox" id="su-usool"><span>'+L('Main ne <b>Usool-o-Zawabit</b> parh liye hain aur in ki pabandi karoon ga.','I have read the <b>Rules</b> and will follow them.','میں نے <b>اصول و ضوابط</b> پڑھ لیے ہیں اور ان کی پابندی کروں گا۔')+' <a href="#" onclick="openUsool();return false" style="color:var(--g2);font-weight:700">'+L('Usool parhein','Read rules','اصول پڑھیں')+'</a></span></div>';
+  h+='</div><button class="green-btn" onclick="doSignup()">'+L('Account banayein','Create account','اکاؤنٹ بنائیں')+'</button>';
+  h+='<button class="ghost-btn" onclick="openLogin()">'+L('Pehle se account hai? Login karein','Already have an account? Log in','پہلے سے اکاؤنٹ ہے؟ لاگ اِن کریں')+'</button>';
+  openSheet(h);
+}
+async function doSignup(){
+  const g=id=>{const e=document.getElementById(id);return e?e.value.trim():''};
+  const name=g('su-name');const mob=normMobile(g('su-mob'));const pin=g('su-pin');
+  if(!name){toast(L('Naam likhein.','Enter your name.','نام لکھیں۔'));return}
+  if(SU.type==='committee'&&!g('su-org')){toast(L('Masjid/Madrasa ka naam likhein.','Enter the masjid/madrasa name.','مسجد/مدرسے کا نام لکھیں۔'));return}
+  if(SU.type==='wali'&&!g('su-gname')){toast(L('Larki ka naam likhein (sirf admin ke liye).','Enter the girl\'s name (for admin only).','لڑکی کا نام لکھیں (صرف منتظم کے لیے)۔'));return}
+  if(!validMobile(mob)){toast(L('Sahi mobile number likhein (03xxxxxxxxx).','Enter a valid mobile number (03xxxxxxxxx).','صحیح موبائل نمبر لکھیں (03xxxxxxxxx)۔'));return}
+  if(!/^\d{4,6}$/.test(pin)){toast(L('PIN 4 se 6 hindson ka rakhein.','PIN must be 4 to 6 digits.','PIN 4 سے 6 ہندسوں کا رکھیں۔'));return}
+  if(!document.getElementById('su-usool').checked){toast(L('Usool-o-Zawabit parh kar tick karein.','Please read and accept the rules.','اصول و ضوابط پڑھ کر نشان لگائیں۔'));return}
+  if(Object.values(S.accounts).some(a=>a.mobile===mob)){toast(L('Is number par pehle se account hai. Login karein.','An account already exists on this number. Please log in.','اس نمبر پر پہلے سے اکاؤنٹ ہے۔ لاگ اِن کریں۔'));return}
+  const acc={id:uid(),type:SU.type,name:name,mobile:mob,pinHash:hash(pin+'ujr-pin'),orgName:SU.type==='committee'?g('su-org'):'',profileId:'',blocked:false,created:Date.now()};
+  let prof=null;
+  if(SU.type!=='committee'){
+    prof={id:uid(),accountId:acc.id,profileNo:S.settings.nextProfileNo++,gender:SU.type==='wali'?'f':'m',name:SU.type==='wali'?'':name,fullName:SU.type==='wali'?g('su-gname'):name,age:'',height:'',city:'',maslak:'',taleem:'',hifz:false,profession:'',marital:'',fatherProf:'',siblings:'',home:'',about:'',req:'',photo:'',photoApproved:false,status:'pending_fees',badges:{sanad:false,wali:false,verified:false},numayan:false,waliName:SU.type==='wali'?name:'',waliMobile:SU.type==='wali'?mob:'',mobile:mob,feesSentAt:0,created:Date.now()};
+    acc.profileId=prof.id;
+  }
+  if(fbReady){
+    try{
+      const cred=await fb.auth.createUserWithEmailAndPassword(authEmail(mob),pinPassword(pin));
+      acc.id=cred.user.uid;
+      await fb.db.collection('accounts').doc(acc.id).set({type:acc.type,name:acc.name,mobile:acc.mobile,orgName:acc.orgName,profileId:acc.profileId,blocked:false,created:acc.created});
+      if(prof){prof.accountId=acc.id;await fb.db.collection('profiles').doc(prof.id).set(pubProfile(prof));await fb.db.collection('privateProfiles').doc(prof.id).set({fullName:prof.fullName,waliName:prof.waliName,waliMobile:prof.waliMobile,mobile:prof.mobile,feesSentAt:0})}
+    }catch(e){toast(L('Account nahi ban saka. Number pehle se istemal mein ho sakta hai.','Could not create account. The number may already be in use.','اکاؤنٹ نہیں بن سکا۔ نمبر پہلے سے استعمال میں ہو سکتا ہے۔'));return}
+  }
+  S.accounts[acc.id]=acc;if(prof)S.profiles[prof.id]=prof;
+  setMe(acc.id);save();closeSheet();
+  toast(L('Account ban gaya! Khush aamdeed.','Account created! Welcome.','اکاؤنٹ بن گیا! خوش آمدید۔'));
+  go('profile');
+  if(prof)setTimeout(()=>openMyProfile(),400);
+}
+
+/* ===== My profile form ===== */
+function openMyProfile(){
+  const p=myProfile();const m=me();if(!p||!m)return;
+  F={gender:p.gender,city:p.city||'',taleem:p.taleem||'',maslak:p.maslak||'',marital:p.marital||'',height:p.height||'',hifz:!!p.hifz,photo:p.photo||''};
+  F._keep={name:p.name||'',age:p.age||'',prof:p.profession||'',fp:p.fatherProf||'',sib:p.siblings||'',home:p.home||'',about:p.about||'',req:p.req||'',wali:p.waliName||'',walimob:p.waliMobile||''};
+  F._fresh=true;
+  refreshProfileForm();
+}
+function refreshProfileForm(){
+  const p=myProfile();if(!p)return;
+  const k=F._keep||{};
+  if(!F._fresh){
+    const val=id=>{const e=document.getElementById(id);return e?e.value:undefined};
+    const keep=(id,key)=>{const v=val(id);if(v!==undefined)k[key]=v};
+    keep('pf-name','name');keep('pf-age','age');keep('pf-prof','prof');keep('pf-fp','fp');keep('pf-sib','sib');keep('pf-home','home');keep('pf-about','about');keep('pf-req','req');keep('pf-wali','wali');keep('pf-walimob','walimob');
+  }
+  F._fresh=false;
+  F._keep=k;
+  const isF=p.gender==='f';
+  let h='<h2>'+L('Meri profile','My profile','میری پروفائل')+'</h2><div class="sub2">'+(isF?L('Larki ki photo aur naam zahir nahi hota. Wali ka naam aur number lazmi hai.','The girl\'s photo and name are never shown. Wali name and number are required.','لڑکی کی تصویر اور نام ظاہر نہیں ہوتا۔ ولی کا نام اور نمبر لازمی ہے۔'):L('Profile admin ki tasdeeq aur fees ke baad zahir hoti hai.','Your profile appears after admin verification and the fee.','پروفائل منتظم کی تصدیق اور فیس کے بعد شائع ہوتی ہے۔'))+'</div><div class="form">';
+  if(!isF)h+='<label class="fl">'+L('Naam','Name','نام')+' <span class="req">*</span></label><input id="pf-name" value="'+esc(k.name||'')+'">';
+  h+='<label class="fl">'+L('Umar','Age','عمر')+' <span class="req">*</span></label><input id="pf-age" inputmode="numeric" value="'+esc(k.age||'')+'" placeholder="27">';
+  h+='<label class="fl">'+L('Qad','Height','قد')+'</label>'+pickBtn('pf-height',F.height||'',L('Chunein','Choose','منتخب کریں'));
+  h+='<label class="fl">'+L('Sheher','City','شہر')+' <span class="req">*</span></label>'+pickBtn('pf-city',F.city?cityLabel(F.city):'',L('Sheher chunein','Choose city','شہر منتخب کریں'));
+  h+='<label class="fl">'+L('Taleem','Education','تعلیم')+' <span class="req">*</span></label>'+pickBtn('pf-taleem',F.taleem||'',L('Chunein','Choose','منتخب کریں'));
+  h+='<label class="fl">'+L('Hifz-e-Quran kiya hai?','Have you memorized the Quran?','حفظِ قرآن کیا ہے؟')+'</label><div class="radio-row"><button class="radio'+(F.hifz?' sel':'')+'" onclick="F.hifz=true;refreshProfileForm()">'+L('Haan','Yes','ہاں')+'</button><button class="radio'+(!F.hifz?' sel':'')+'" onclick="F.hifz=false;refreshProfileForm()">'+L('Nahi','No','نہیں')+'</button></div><div class="hint">'+L('Sanad ki tasdeeq admin karega, phir badge milega.','Admin will verify your sanad, then the badge is given.','سند کی تصدیق منتظم کرے گا، پھر نشان ملے گا۔')+'</div>';
+  h+='<label class="fl">'+L('Pesha','Profession','پیشہ')+'</label><input id="pf-prof" value="'+esc(k.prof||'')+'" placeholder="'+L('Masalan: Imam / Qari','e.g. Imam / Qari','مثلاً: امام / قاری')+'">';
+  h+='<label class="fl">'+L('Azwaaji halat','Marital status','ازدواجی حالت')+'</label>'+pickBtn('pf-marital',F.marital||'',L('Chunein','Choose','منتخب کریں'));
+  h+='<label class="fl">'+L('Maslak','Maslak','مسلک')+'</label>'+pickBtn('pf-maslak',F.maslak||'',L('Chunein','Choose','منتخب کریں'));
+  h+='<label class="fl">'+L('Walid ka pesha','Father\'s profession','والد کا پیشہ')+'</label><input id="pf-fp" value="'+esc(k.fp||'')+'">';
+  h+='<label class="fl">'+L('Bhai behen','Siblings','بھائی بہن')+'</label><input id="pf-sib" value="'+esc(k.sib||'')+'" placeholder="'+L('Masalan: 2 bhai, 1 behen','e.g. 2 brothers, 1 sister','مثلاً: 2 بھائی، 1 بہن')+'">';
+  h+='<label class="fl">'+L('Rehaish','Residence','رہائش')+'</label><input id="pf-home" value="'+esc(k.home||'')+'" placeholder="'+L('Masalan: Apna ghar, Mianwali','e.g. Own house, Mianwali','مثلاً: اپنا گھر، میانوالی')+'">';
+  h+='<label class="fl">'+L('Apne baare mein','About yourself','اپنے بارے میں')+'</label><textarea id="pf-about">'+esc(k.about||'')+'</textarea>';
+  h+='<label class="fl">'+L('Matlooba rishta','Looking for','مطلوبہ رشتہ')+'</label><textarea id="pf-req">'+esc(k.req||'')+'</textarea>';
+  if(isF){
+    h+='<label class="fl">'+L('Wali ka naam','Wali name','ولی کا نام')+' <span class="req">*</span></label><input id="pf-wali" value="'+esc(k.wali||'')+'">';
+    h+='<label class="fl">'+L('Wali ka mobile number','Wali mobile number','ولی کا موبائل نمبر')+' <span class="req">*</span></label><input id="pf-walimob" inputmode="tel" value="'+esc(k.walimob||'')+'"><div class="hint">'+L('Number sirf admin ko nazar aata hai.','The number is visible only to admin.','نمبر صرف منتظم کو نظر آتا ہے۔')+'</div>';
+  }else{
+    h+='<label class="fl">'+L('Tasveer (ikhtiyari)','Photo (optional)','تصویر (اختیاری)')+'</label><div style="display:flex;gap:12px;align-items:center"><div class="avatar boy" style="width:56px;height:56px">'+(F.photo?'<img src="'+esc(F.photo)+'" alt="">':avatarSVG('m'))+'</div><label class="mini" style="cursor:pointer">'+L('Tasveer chunein','Choose photo','تصویر منتخب کریں')+'<input type="file" accept="image/*" style="display:none" onchange="choosePhoto(this)"></label></div><div class="hint">'+L('Tasveer admin ki manzoori ke baad nazar aati hai.','The photo appears after admin approval.','تصویر منتظم کی منظوری کے بعد نظر آتی ہے۔')+'</div>';
+  }
+  h+='</div><button class="gold-btn" onclick="saveMyProfile()">'+L('Profile mehfooz karein','Save profile','پروفائل محفوظ کریں')+'</button>';
+  openSheet(h);
+}
+function choosePhoto(inp){
+  const f=inp.files&&inp.files[0];if(!f)return;
+  const img=new Image();const url=URL.createObjectURL(f);
+  img.onload=()=>{const c=document.createElement('canvas');const max=480;const sc=Math.min(1,max/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);F.photo=c.toDataURL('image/jpeg',0.82);URL.revokeObjectURL(url);refreshProfileForm()};
+  img.src=url;
+}
+async function saveMyProfile(){
+  const p=myProfile();if(!p)return;
+  const g=id=>{const e=document.getElementById(id);return e?e.value.trim():''};
+  const age=Number(g('pf-age'))||0;
+  if(p.gender==='m'&&!g('pf-name')){toast(L('Naam likhein.','Enter your name.','نام لکھیں۔'));return}
+  if(age<16||age>80){toast(L('Sahi umar likhein.','Enter a valid age.','صحیح عمر لکھیں۔'));return}
+  if(!F.city){toast(L('Sheher chunein.','Choose a city.','شہر منتخب کریں۔'));return}
+  if(!F.taleem){toast(L('Taleem chunein.','Choose education.','تعلیم منتخب کریں۔'));return}
+  if(p.gender==='f'){
+    if(!g('pf-wali')){toast(L('Wali ka naam lazmi hai.','Wali name is required.','ولی کا نام لازمی ہے۔'));return}
+    if(!validMobile(g('pf-walimob'))){toast(L('Wali ka sahi mobile number likhein.','Enter a valid wali mobile number.','ولی کا صحیح موبائل نمبر لکھیں۔'));return}
+  }
+  if(p.gender==='m')p.name=g('pf-name');
+  p.age=age;p.height=F.height||'';p.city=F.city;p.taleem=F.taleem;p.hifz=!!F.hifz;p.profession=g('pf-prof');p.marital=F.marital||'';p.maslak=F.maslak||'';p.fatherProf=g('pf-fp');p.siblings=g('pf-sib');p.home=g('pf-home');p.about=g('pf-about');p.req=g('pf-req');
+  if(p.gender==='f'){p.waliName=g('pf-wali');p.waliMobile=normMobile(g('pf-walimob'));p.photo='';p.photoApproved=false}
+  else if(F.photo!==p.photo){p.photo=F.photo||'';p.photoApproved=false}
+  if(fbReady){try{await fb.db.collection('profiles').doc(p.id).set(pubProfile(p));await fb.db.collection('privateProfiles').doc(p.id).set({fullName:p.fullName||p.name||'',waliName:p.waliName||'',waliMobile:p.waliMobile||'',mobile:p.mobile||'',feesSentAt:p.feesSentAt||0})}catch(e){fbErr(e);return}}
+  save();closeSheet();toast(L('Profile mehfooz ho gayi.','Profile saved.','پروفائل محفوظ ہو گئی۔'));render();
+}
+
+/* ===== Admin ===== */
+function pinNeedsSetup(){return !S.settings.adminPinHash}
+function adminGate(){
+  if(pinNeedsSetup()){
+    openSheet('<h2>'+L('Admin PIN banayein','Create admin PIN','منتظم کا PIN بنائیں')+'</h2><div class="sub2">'+L('Pehli dafa admin PIN rakhein. Ye PIN sirf aap ko maloom hona chahiye.','Set the admin PIN for the first time. Only you should know it.','پہلی دفعہ منتظم کا PIN رکھیں۔ یہ PIN صرف آپ کو معلوم ہونا چاہیے۔')+'</div><div class="form"><label class="fl">'+L('Naya PIN (4-6 hindse)','New PIN (4-6 digits)','نیا PIN (4-6 ہندسے)')+'</label><input id="ad-pin" type="password" inputmode="numeric" maxlength="6"><label class="fl">'+L('PIN dobara likhein','Repeat PIN','PIN دوبارہ لکھیں')+'</label><input id="ad-pin2" type="password" inputmode="numeric" maxlength="6"></div><button class="green-btn" onclick="adminSetPin()">'+L('PIN mehfooz karein','Save PIN','PIN محفوظ کریں')+'</button>');
+    return;
+  }
+  openSheet('<h2>'+L('Admin login','Admin login','منتظم لاگ اِن')+'</h2><div class="form"><label class="fl">Admin PIN</label><input id="ad-pin" type="password" inputmode="numeric" maxlength="6"></div><button class="green-btn" onclick="adminLogin()">'+L('Dakhil hon','Enter','داخل ہوں')+'</button>');
+}
+function adminSetPin(){
+  const p1=document.getElementById('ad-pin').value.trim();const p2=document.getElementById('ad-pin2').value.trim();
+  if(!/^\d{4,6}$/.test(p1)){toast(L('PIN 4 se 6 hindson ka rakhein.','PIN must be 4 to 6 digits.','PIN 4 سے 6 ہندسوں کا رکھیں۔'));return}
+  if(p1!==p2){toast(L('Dono PIN aik jaise nahi hain.','The PINs do not match.','دونوں PIN ایک جیسے نہیں ہیں۔'));return}
+  S.settings.adminPinHash=hash(p1+'ujr-admin');save();adminOn=true;sessionStorage.setItem('ujr-admin','1');adminAfterPin();
+}
+function adminLogin(){
+  const p=document.getElementById('ad-pin').value.trim();
+  if(hash(p+'ujr-admin')!==S.settings.adminPinHash){toast(L('PIN ghalat hai.','Wrong PIN.','PIN غلط ہے۔'));return}
+  adminOn=true;sessionStorage.setItem('ujr-admin','1');adminAfterPin();
+}
+function adminAfterPin(){
+  if(fbReady&&!adminUser){
+    openSheet('<h2>'+L('Admin Gmail login','Admin Gmail login','منتظم Gmail لاگ اِن')+'</h2><div class="sub2">'+L('Asal maloomat ke liye admin Gmail se login karein.','Log in with the admin Gmail for live data.','اصل معلومات کے لیے منتظم Gmail سے لاگ اِن کریں۔')+'</div><div class="form"><label class="fl">Gmail</label><input id="ad-email" type="email" value="hhamzaa644@gmail.com"><label class="fl">'+L('Password','Password','پاس ورڈ')+'</label><input id="ad-pass" type="password"></div><button class="green-btn" onclick="adminFbLogin()">'+L('Login karein','Log in','لاگ اِن کریں')+'</button>');
+    return;
+  }
+  if(fbReady){fbAdminLoad().then(()=>openAdmin())}else openAdmin();
+}
+async function adminFbLogin(){
+  const em=document.getElementById('ad-email').value.trim();const pw=document.getElementById('ad-pass').value;
+  try{await fb.adminAuth.signInWithEmailAndPassword(em,pw);await fbAdminLoad();openAdmin()}
+  catch(e){toast(L('Gmail login nahi hua. Email/password check karein.','Gmail login failed. Check email/password.','Gmail لاگ اِن نہیں ہوا۔ ای میل اور پاس ورڈ دیکھیں۔'))}
+}
+let AD={tab:'jobs'};
+function openAdmin(){
+  const pendJobs=Object.values(S.jobs).filter(j=>j.status==='pending').length;
+  const pendPros=Object.values(S.profiles).filter(p=>p.status==='fees_sent'||p.status==='pending_fees').length;
+  const pendApps=Object.values(S.applications).filter(a=>a.status==='pending').length+Object.values(S.requests).filter(r=>r.status==='pending').length;
+  const openReps=Object.values(S.reports).filter(r=>r.status==='open').length;
+  let h='<h2>🛡️ '+L('Admin Panel','Admin Panel','انتظامی پینل')+'</h2>';
+  h+='<div class="adm-tabs"><button class="chip'+(AD.tab==='jobs'?' active':'')+'" onclick="AD.tab=\'jobs\';openAdmin()">'+L('Jobs','Jobs','نوکریاں')+(pendJobs?' ('+pendJobs+')':'')+'</button><button class="chip'+(AD.tab==='profiles'?' active':'')+'" onclick="AD.tab=\'profiles\';openAdmin()">'+L('Profiles','Profiles','پروفائل')+(pendPros?' ('+pendPros+')':'')+'</button><button class="chip'+(AD.tab==='apps'?' active':'')+'" onclick="AD.tab=\'apps\';openAdmin()">'+L('Darkhwastein','Requests','درخواستیں')+(pendApps?' ('+pendApps+')':'')+'</button><button class="chip'+(AD.tab==='reports'?' active':'')+'" onclick="AD.tab=\'reports\';openAdmin()">'+L('Reports','Reports','رپورٹیں')+(openReps?' ('+openReps+')':'')+'</button><button class="chip'+(AD.tab==='settings'?' active':'')+'" onclick="AD.tab=\'settings\';openAdmin()">'+L('Settings','Settings','ترتیبات')+'</button></div>';
+  if(AD.tab==='jobs')h+=adminJobsHTML();
+  else if(AD.tab==='profiles')h+=adminProfilesHTML();
+  else if(AD.tab==='apps')h+=adminAppsHTML();
+  else if(AD.tab==='reports')h+=adminReportsHTML();
+  else h+=adminSettingsHTML();
+  h+='<button class="ghost-btn" onclick="adminOn=false;sessionStorage.removeItem(\'ujr-admin\');closeSheet()">'+L('Admin band karein','Exit admin','منتظم بند کریں')+'</button>';
+  openSheet(h);
+}
+function adminJobsHTML(){
+  const jobs=Object.values(S.jobs).sort((a,b)=>b.created-a.created);
+  if(!jobs.length)return '<div class="cards">'+emptyBox(ICN.mosque,L('Abhi koi job nahi aayi.','No jobs yet.','ابھی کوئی نوکری نہیں آئی۔'))+'</div>';
+  return jobs.map(j=>{
+    const acc=S.accounts[j.accountId];
+    let h='<div class="list-item"><div class="t">'+esc(roleLabel(j.role))+' — '+esc(j.orgName)+'</div><div class="d">'+esc(cityLabel(j.city))+' · '+fmtRs(j.salMin)+(j.salMax&&j.salMax!==j.salMin?' – '+fmtRs(j.salMax):'')+' · '+L('Rehaish','Residence','رہائش')+': '+(j.rehaish?L('Haan','Yes','ہاں'):L('Nahi','No','نہیں'))+(j.lastDate?' · '+L('Aakhri tareekh','Deadline','آخری تاریخ')+': '+fmtDate(j.lastDate):'')+'</div>';
+    h+='<div class="d">'+L('Committee','Committee','کمیٹی')+': '+esc(j.contactName||(acc?acc.name:'—'))+' · '+esc(j.contactMobile||(acc?acc.mobile:'—'))+(j.numayanFeesSentAt&&!jobNumayan(j)?' · <b>'+L('Numayan fees aayi hai','Featured fee received','نمایاں فیس آئی ہے')+'</b>':'')+(jobNumayan(j)?' · ★ '+L('Numayan','Featured','نمایاں')+' ('+daysLeft(j.numayanUntil)+' '+L('din baqi','days left','دن باقی')+')':'')+'</div>';
+    h+=statusPill(jobExpired(j)?'expired':j.status);
+    h+='<div class="mini-btns">';
+    if(j.status==='pending')h+='<button class="mini solid" onclick="adminJobApprove(\''+j.id+'\')">✓ '+L('Manzoor karein','Approve','منظور کریں')+'</button><button class="mini danger" onclick="adminJobReject(\''+j.id+'\')">✕ '+L('Mustarad','Reject','مسترد')+'</button>';
+    if(j.status==='active')h+='<button class="mini" onclick="adminJobBadge(\''+j.id+'\')">'+(j.badges&&j.badges.masjid?L('Masjid nishan hatayein','Remove masjid badge','مسجد کا نشان ہٹائیں'):L('Masjid tasdeeq nishan dein','Give masjid badge','مسجد کی تصدیق کا نشان دیں'))+'</button>';
+    if(j.numayanFeesSentAt&&!jobNumayan(j))h+='<button class="mini gold" onclick="adminJobNumayan(\''+j.id+'\')">★ '+L('Fees tasdeeq — Numayan karein','Confirm fee — feature','فیس کی تصدیق — نمایاں کریں')+'</button>';
+    if(jobExpired(j))h+='<button class="mini solid" onclick="renewJob(\''+j.id+'\');openAdmin()">'+L('Tajdeed karein','Renew','تجدید کریں')+'</button>';
+    h+='<button class="mini" onclick="openJob(\''+j.id+'\')">'+L('Dekhein','View','دیکھیں')+'</button></div></div>';
+    return h;
+  }).join('');
+}
+async function adminJobApprove(id){const j=S.jobs[id];if(!j)return;j.status='active';j.expiresAt=Date.now()+(S.settings.jobDays||30)*86400000;if(fbReady){try{await fb.adminDb.collection('jobs').doc(id).update({status:'active',expiresAt:j.expiresAt})}catch(e){fbErr(e);return}}save();toast(L('Job manzoor ho gayi.','Job approved.','نوکری منظور ہو گئی۔'));openAdmin()}
+async function adminJobReject(id){const j=S.jobs[id];if(!j)return;j.status='rejected';if(fbReady){try{await fb.adminDb.collection('jobs').doc(id).update({status:'rejected'})}catch(e){fbErr(e);return}}save();toast(L('Job mustarad kar di gayi.','Job rejected.','نوکری مسترد کر دی گئی۔'));openAdmin()}
+async function adminJobBadge(id){const j=S.jobs[id];if(!j)return;j.badges=j.badges||{masjid:false};j.badges.masjid=!j.badges.masjid;if(fbReady){try{await fb.adminDb.collection('jobs').doc(id).update({badges:j.badges})}catch(e){fbErr(e);return}}save();openAdmin()}
+async function adminJobNumayan(id){const j=S.jobs[id];if(!j)return;j.numayanUntil=Date.now()+(S.settings.numayanDays||7)*86400000;j.numayanFeesSentAt=0;if(fbReady){try{await fb.adminDb.collection('jobs').doc(id).update({numayanUntil:j.numayanUntil});await fb.adminDb.collection('privateJobs').doc(id).set({contactName:j.contactName||'',contactMobile:j.contactMobile||'',numayanFeesSentAt:0})}catch(e){fbErr(e);return}}save();toast(L('Job Numayan ho gayi.','Job featured.','نوکری نمایاں ہو گئی۔'));openAdmin()}
+function adminProfilesHTML(){
+  const pros=Object.values(S.profiles).sort((a,b)=>b.created-a.created);
+  if(!pros.length)return '<div class="cards">'+emptyBox(ICN.rings,L('Abhi koi profile nahi aayi.','No profiles yet.','ابھی کوئی پروفائل نہیں آئی۔'))+'</div>';
+  return pros.map(p=>{
+    const acc=S.accounts[p.accountId];
+    let h='<div class="list-item"><div class="t">'+esc(displayName(p))+(p.gender==='f'&&p.fullName?' ('+esc(p.fullName)+')':'')+'</div>';
+    h+='<div class="d">'+(p.gender==='f'?L('Larki','Girl','لڑکی'):L('Larka','Boy','لڑکا'))+' · '+L('Umar','Age','عمر')+' '+esc(p.age||'—')+' · '+esc(p.taleem||'—')+' · '+esc(cityLabel(p.city))+'</div>';
+    h+='<div class="d">'+L('Mobile','Mobile','موبائل')+': '+esc(p.mobile||(acc?acc.mobile:'—'))+(p.gender==='f'?' · '+L('Wali','Wali','ولی')+': '+esc(p.waliName||'—')+' · '+esc(p.waliMobile||'—'):'')+(p.feesSentAt?' · '+L('Fees bheji gayi','Fee sent','فیس بھیجی گئی'):'')+'</div>';
+    h+=statusPill(p.status)+'<div class="badges">'+badgesHTML(p)+'</div>';
+    h+='<div class="mini-btns">';
+    if(p.status==='fees_sent')h+='<button class="mini solid" onclick="adminProfileApprove(\''+p.id+'\')">✓ '+L('Fees tasdeeq — profile active karein','Confirm fee — activate','فیس کی تصدیق — پروفائل فعال کریں')+'</button>';
+    if(p.status==='pending_fees')h+='<button class="mini solid" onclick="adminProfileApprove(\''+p.id+'\')">✓ '+L('Profile active karein','Activate profile','پروفائل فعال کریں')+'</button>';
+    if(p.status!=='rejected')h+='<button class="mini danger" onclick="adminProfileReject(\''+p.id+'\')">✕ '+L('Mustarad','Reject','مسترد')+'</button>';
+    h+='<button class="mini" onclick="adminBadge(\''+p.id+'\',\'sanad\')">'+(p.badges&&p.badges.sanad?L('Sanad nishan hatayein','Remove sanad badge','سند کا نشان ہٹائیں'):L('Sanad nishan dein','Give sanad badge','سند کا نشان دیں'))+'</button>';
+    if(p.gender==='f')h+='<button class="mini" onclick="adminBadge(\''+p.id+'\',\'wali\')">'+(p.badges&&p.badges.wali?L('Wali nishan hatayein','Remove wali badge','ولی کا نشان ہٹائیں'):L('Wali nishan dein','Give wali badge','ولی کا نشان دیں'))+'</button>';
+    h+='<button class="mini" onclick="adminBadge(\''+p.id+'\',\'verified\')">'+(p.badges&&p.badges.verified?L('Tasdeeq hatayein','Remove verified','تصدیق ہٹائیں'):L('Tasdeeq dein','Give verified','تصدیق دیں'))+'</button>';
+    h+='<button class="mini" onclick="adminBadge(\''+p.id+'\',\'numayan\')">'+(p.numayan?L('Numayan hatayein','Remove featured','نمایاں ہٹائیں'):L('Numayan karein','Feature','نمایاں کریں'))+'</button>';
+    if(p.gender==='m'&&p.photo&&!p.photoApproved)h+='<button class="mini gold" onclick="adminPhoto(\''+p.id+'\')">'+L('Tasveer manzoor karein','Approve photo','تصویر منظور کریں')+'</button>';
+    h+='<button class="mini" onclick="openProfile(\''+p.id+'\')">'+L('Dekhein','View','دیکھیں')+'</button>';
+    if(acc&&!acc.blocked)h+='<button class="mini danger" onclick="adminBlock(\''+acc.id+'\')">'+L('Account band karein','Block account','اکاؤنٹ بند کریں')+'</button>';
+    h+='</div></div>';
+    return h;
+  }).join('');
+}
+async function adminProfileApprove(id){const p=S.profiles[id];if(!p)return;p.status='active';if(fbReady){try{await fb.adminDb.collection('profiles').doc(id).update({status:'active'})}catch(e){fbErr(e);return}}save();toast(L('Profile active ho gayi.','Profile activated.','پروفائل فعال ہو گئی۔'));openAdmin()}
+async function adminProfileReject(id){const p=S.profiles[id];if(!p)return;p.status='rejected';if(fbReady){try{await fb.adminDb.collection('profiles').doc(id).update({status:'rejected'})}catch(e){fbErr(e);return}}save();toast(L('Profile mustarad kar di gayi.','Profile rejected.','پروفائل مسترد کر دی گئی۔'));openAdmin()}
+async function adminBadge(id,key){const p=S.profiles[id];if(!p)return;if(key==='numayan'){p.numayan=!p.numayan;if(fbReady){try{await fb.adminDb.collection('profiles').doc(id).update({numayan:p.numayan})}catch(e){fbErr(e);return}}}else{p.badges=p.badges||{sanad:false,wali:false,verified:false};p.badges[key]=!p.badges[key];if(fbReady){try{await fb.adminDb.collection('profiles').doc(id).update({badges:p.badges})}catch(e){fbErr(e);return}}}save();openAdmin()}
+async function adminPhoto(id){const p=S.profiles[id];if(!p)return;p.photoApproved=true;if(fbReady){try{await fb.adminDb.collection('profiles').doc(id).update({photoApproved:true})}catch(e){fbErr(e);return}}save();toast(L('Tasveer manzoor ho gayi.','Photo approved.','تصویر منظور ہو گئی۔'));openAdmin()}
+async function adminBlock(accId){const a=S.accounts[accId];if(!a)return;a.blocked=true;if(fbReady){try{await fb.adminDb.collection('accounts').doc(accId).update({blocked:true})}catch(e){fbErr(e);return}}save();toast(L('Account band kar diya gaya.','Account blocked.','اکاؤنٹ بند کر دیا گیا۔'));openAdmin()}
+function adminAppsHTML(){
+  let h='';
+  const apps=Object.values(S.applications).sort((a,b)=>b.created-a.created);
+  h+='<div class="sec"><h2>📨 '+L('Nokri Darkhwastein','Job Applications','نوکری کی درخواستیں')+'</h2></div>';
+  if(!apps.length)h+='<div class="cards">'+emptyBox(ICN.mail,L('Abhi koi application nahi aayi.','No applications yet.','ابھی کوئی درخواست نہیں آئی۔'))+'</div>';
+  apps.forEach(a=>{const j=findJob(a.jobId);h+='<div class="list-item"><div class="t">'+esc(a.name)+' → '+(j?esc(roleLabel(j.role))+' ('+esc(j.orgName)+')':'—')+'</div><div class="d">'+esc(a.mobile)+(a.taleem?' · '+esc(a.taleem):'')+(a.tajurba?' · '+esc(a.tajurba):'')+(a.message?'<br>'+esc(a.message):'')+'</div>'+statusPill(a.status)+(a.status==='pending'?'<div class="mini-btns"><button class="mini solid" onclick="adminForwardApp(\''+a.id+'\')">✓ '+L('Committee ko bhejein','Forward to committee','کمیٹی کو بھیجیں')+'</button><button class="mini danger" onclick="adminRejectApp(\''+a.id+'\')">✕ '+L('Mustarad','Reject','مسترد')+'</button></div>':'')+'</div>'});
+  const reqs=Object.values(S.requests).sort((a,b)=>b.created-a.created);
+  h+='<div class="sec"><h2>💌 '+L('Rishta Darkhwastein','Match Requests','رشتہ درخواستیں')+'</h2></div>';
+  if(!reqs.length)h+='<div class="cards">'+emptyBox(ICN.heart,L('Abhi koi darkhwast nahi aayi.','No requests yet.','ابھی کوئی درخواست نہیں آئی۔'))+'</div>';
+  reqs.forEach(r=>{const f=findProfile(r.fromProfileId);const t=findProfile(r.toProfileId);h+='<div class="list-item"><div class="t">'+esc(f?displayName(f):'—')+' → '+esc(t?displayName(t):'—')+'</div><div class="d">'+(t&&t.gender==='f'?L('Wali','Wali','ولی')+': '+esc(t.waliName||'—')+' · '+esc(t.waliMobile||'—'):'')+'</div>'+statusPill(r.status)+(r.status==='pending'?'<div class="mini-btns"><button class="mini solid" onclick="adminForwardReq(\''+r.id+'\')">✓ '+L('Wali se rabta shuru karein','Start wali contact','ولی سے رابطہ شروع کریں')+'</button><button class="mini danger" onclick="adminRejectReq(\''+r.id+'\')">✕ '+L('Mustarad','Reject','مسترد')+'</button></div>':'')+'</div>'});
+  return h;
+}
+async function adminForwardApp(id){const a=S.applications[id];if(!a)return;a.status='forwarded';if(fbReady){try{await fb.adminDb.collection('applications').doc(id).update({status:'forwarded'})}catch(e){fbErr(e);return}}save();toast(L('Application committee ko bhej di gayi.','Application forwarded to committee.','درخواست کمیٹی کو بھیج دی گئی۔'));openAdmin()}
+async function adminRejectApp(id){const a=S.applications[id];if(!a)return;a.status='rejected';if(fbReady){try{await fb.adminDb.collection('applications').doc(id).update({status:'rejected'})}catch(e){fbErr(e);return}}save();openAdmin()}
+async function adminForwardReq(id){const r=S.requests[id];if(!r)return;r.status='forwarded';if(fbReady){try{await fb.adminDb.collection('requests').doc(id).update({status:'forwarded'})}catch(e){fbErr(e);return}}save();toast(L('Darkhwast aage bhej di gayi — ab wali se rabta karein.','Request forwarded — now contact the wali.','درخواست آگے بھیج دی گئی — اب ولی سے رابطہ کریں۔'));openAdmin()}
+async function adminRejectReq(id){const r=S.requests[id];if(!r)return;r.status='rejected';if(fbReady){try{await fb.adminDb.collection('requests').doc(id).update({status:'rejected'})}catch(e){fbErr(e);return}}save();openAdmin()}
+function adminReportsHTML(){
+  const reps=Object.values(S.reports).sort((a,b)=>b.created-a.created);
+  if(!reps.length)return '<div class="cards">'+emptyBox('⚠',L('Koi report nahi hai.','No reports.','کوئی رپورٹ نہیں ہے۔'))+'</div>';
+  return reps.map(r=>{
+    const target=r.kind==='job'?findJob(r.targetId):findProfile(r.targetId);
+    const tname=target?(r.kind==='job'?roleLabel(target.role)+' — '+target.orgName:displayName(target)):'—';
+    const from=S.accounts[r.fromAccountId];
+    return '<div class="list-item"><div class="t">'+(r.kind==='job'?L('Job report','Job report','نوکری کی رپورٹ'):L('Profile report','Profile report','پروفائل کی رپورٹ'))+': '+esc(tname)+'</div><div class="d">'+L('Wajah','Reason','وجہ')+': '+esc(r.reason)+(r.detail?'<br>'+esc(r.detail):'')+'<br>'+L('Report karne wala','Reported by','رپورٹ کرنے والا')+': '+esc(from?from.name+' ('+from.mobile+')':'—')+'</div>'+statusPill(r.status==='open'?'pending':'forwarded')+(r.status==='open'?'<div class="mini-btns"><button class="mini solid" onclick="closeReport(\''+r.id+'\')">✓ '+L('Report band karein','Close report','رپورٹ بند کریں')+'</button><button class="mini" onclick="'+(r.kind==='job'?'openJob':'openProfile')+'(\''+r.targetId+'\')">'+L('Dekhein','View','دیکھیں')+'</button></div>':'')+'</div>';
+  }).join('');
+}
+async function closeReport(id){const r=S.reports[id];if(!r)return;r.status='closed';if(fbReady){try{await fb.adminDb.collection('reports').doc(id).update({status:'closed'})}catch(e){fbErr(e);return}}save();openAdmin()}
+function adminSettingsHTML(){
+  const s=S.settings;
+  let h='<div class="form">';
+  h+='<label class="fl">'+L('Rishta profile fees (Rs.)','Match profile fee (Rs.)','رشتہ پروفائل فیس (روپے)')+'</label><input id="st-pfee" inputmode="numeric" value="'+s.profileFee+'">';
+  h+='<label class="fl">'+L('Numayan job fees (Rs.)','Featured job fee (Rs.)','نمایاں نوکری فیس (روپے)')+'</label><input id="st-nfee" inputmode="numeric" value="'+s.numayanFee+'">';
+  h+='<label class="fl">'+L('Numayan muddat (din)','Featured duration (days)','نمایاں مدت (دن)')+'</label><input id="st-ndays" inputmode="numeric" value="'+s.numayanDays+'">';
+  h+='<label class="fl">'+L('Job ki muddat (din)','Job duration (days)','نوکری کی مدت (دن)')+'</label><input id="st-jdays" inputmode="numeric" value="'+s.jobDays+'">';
+  h+='<label class="fl">'+L('Shehron ki list (har line mein ek sheher)','City list (one city per line)','شہروں کی فہرست (ہر سطر میں ایک شہر)')+'</label><textarea id="st-cities" style="min-height:140px">'+esc((s.cities||CITIES).join('\n'))+'</textarea>';
+  h+='</div><button class="green-btn" onclick="adminSaveSettings()">'+L('Settings mehfooz karein','Save settings','ترتیبات محفوظ کریں')+'</button>';
+  h+='<div class="note-card">'+L('Accounts: '+Object.keys(S.accounts).length+' · Jobs: '+Object.keys(S.jobs).length+' · Profiles: '+Object.keys(S.profiles).length,'Accounts: '+Object.keys(S.accounts).length+' · Jobs: '+Object.keys(S.jobs).length+' · Profiles: '+Object.keys(S.profiles).length,'اکاؤنٹس: '+Object.keys(S.accounts).length+' · نوکریاں: '+Object.keys(S.jobs).length+' · پروفائلز: '+Object.keys(S.profiles).length)+'</div>';
+  return h;
+}
+async function adminSaveSettings(){
+  const num=id=>Number(document.getElementById(id).value.replace(/[^0-9]/g,''))||0;
+  const pf=num('st-pfee'),nf=num('st-nfee'),nd=num('st-ndays'),jd=num('st-jdays');
+  const cities=document.getElementById('st-cities').value.split('\n').map(x=>x.trim()).filter(Boolean);
+  if(pf)S.settings.profileFee=pf;if(nf)S.settings.numayanFee=nf;if(nd)S.settings.numayanDays=nd;if(jd)S.settings.jobDays=jd;if(cities.length)S.settings.cities=cities;
+  if(fbReady){try{await fb.adminDb.collection('settings').doc('main').set({profileFee:S.settings.profileFee,numayanFee:S.settings.numayanFee,numayanDays:S.settings.numayanDays,jobDays:S.settings.jobDays,cities:S.settings.cities})}catch(e){fbErr(e);return}}
+  save();toast(L('Settings mehfooz ho gayin.','Settings saved.','ترتیبات محفوظ ہو گئیں۔'));openAdmin();
+}
+
+/* ===== Invite Friends (v1.2.1, Shah g 20 Dec 2026) — share har app mein jaye
+   (system share sheet), text ke sath web + app dono links. ===== */
+const INVITE_WEB_URL='https://hamzaapps.github.io/ulama';
+const INVITE_APP_URL='https://hamzaapps.github.io/hamza-apps/ulama-jobs-rishte.html';
+function inviteText(){
+  return L('Ulama Jobs & Rishte — ulama aur huffaz ke liye nokriyan aur ba-pardah rishte, bilkul muft.\n🌐 Web app (bina download): '+INVITE_WEB_URL+'\n📲 Android app download: '+INVITE_APP_URL,
+    'Ulama Jobs & Rishte — jobs and modest matches for ulama and huffaz, completely free.\n🌐 Web app (no download): '+INVITE_WEB_URL+'\n📲 Download the Android app: '+INVITE_APP_URL,
+    'علماء جابز و رشتے — علماء و حفاظ کے لیے نوکریاں اور باپردہ رشتے، بالکل مفت۔\n🌐 ویب ایپ (بغیر ڈاؤن لوڈ): '+INVITE_WEB_URL+'\n📲 اینڈرائیڈ ایپ ڈاؤن لوڈ: '+INVITE_APP_URL);
+}
+async function shareEverywhere(text){
+  text=String(text||'');
+  try{
+    if(window.AndroidBridge&&AndroidBridge.shareText){AndroidBridge.shareText(text);return 'native'}
+  }catch(e){}
+  try{
+    if(navigator.share){await navigator.share({title:'Ulama Jobs & Rishte',text});return 'webshare'}
+  }catch(e){if(e&&e.name==='AbortError')return 'aborted'}
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(text);toast(L('Link copy ho gaya hai — jahan chahein paste kar dein','Text copied — paste it anywhere you like','متن کاپی ہو گیا ہے — جہاں چاہیں پیسٹ کر دیں'));return 'clipboard'}
+  }catch(e){}
+  try{
+    const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
+    toast(L('Link copy ho gaya hai — jahan chahein paste kar dein','Text copied — paste it anywhere you like','متن کاپی ہو گیا ہے — جہاں چاہیں پیسٹ کر دیں'));return 'clipboard'
+  }catch(e){}
+  return 'failed';
+}
+function inviteFriends(){shareEverywhere(inviteText())}
+
+/* ===== Update check (Drive version JSON) ===== */
+async function checkUpdate(){
+  try{
+    let txt='';
+    if(window.AndroidBridge&&AndroidBridge.fetchVersionJson){txt=AndroidBridge.fetchVersionJson(UPDATE_JSON_URL)}
+    if(!txt){const r=await fetch(UPDATE_JSON_URL);if(r.ok)txt=await r.text()}
+    if(!txt)return;
+    const v=JSON.parse(txt);
+    if(v&&Number(v.versionCode)>APP_VERSION_CODE&&v.apkFileId){
+      const url='https://drive.usercontent.google.com/download?id='+v.apkFileId+'&export=download&confirm=t';
+      var bar=document.getElementById('updbar'),tx=document.getElementById('updtext'),lk=document.getElementById('updlink');
+      if(bar&&tx&&lk){tx.innerHTML='<b>'+L('Naya version aa gaya hai','New update available','نیا ورژن آ گیا ہے')+'</b> — v'+esc(v.versionName||'');lk.href=url;bar.classList.add('on')}
+    }
+  }catch(e){/* offline — khamoshi se skip */}
+}
+
+/* ===== Init ===== */
+load();applyLang();render();initFirebase();setTimeout(checkUpdate,2500);
+window.UJR={inviteText,shareEverywhere,inviteFriends,checkUpdate,profileHTML,version:()=>APP_VERSION,code:()=>APP_VERSION_CODE,setLang:function(l){lang=l;applyLang();render()},go,render};
+if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){if(r.scope.endsWith('/hamza-apps/'))r.unregister()})}).catch(function(){});navigator.serviceWorker.register('ulama-jobs-rishte-sw.js',{scope:'ulama-jobs-rishte-app.html'}).catch(()=>{})}
+
+/* Back par exit card — 20 Dec 2026 */
+let __allowExit=false;
+function showExitCard(){
+ openSheet('<div class="sheet-title">🚪 '+L('App band karni hai?','Close the app?','ایپ بند کرنی ہے؟')+'</div>'
+ +'<p class="hint" style="text-align:center">'+L('Aap app se bahir jane wale hain.','You are about to leave the app.','آپ ایپ سے باہر جانے والے ہیں۔')+'</p>'
+ +'<button style="display:block;width:100%;background:linear-gradient(135deg,#0B6B4F,#12A37C);color:#fff;border:none;border-radius:11px;padding:13px;font-size:15px;font-weight:800;margin-top:12px" id="exit-yes" onclick="exitApp()">'+L('Band karein','Close app','بند کریں')+'</button>'
+ +'<button style="display:block;width:100%;background:#fff;color:#0B6B4F;border:1.5px solid #DCEAE2;border-radius:11px;padding:13px;font-size:15px;font-weight:800;margin-top:9px" onclick="closeSheet()">'+L('Rehne dein','Stay','رہنے دیں')+'</button>',true);
+}
+
+function showGoodbye(){
+ var d=document.createElement('div');
+ d.style.cssText='position:fixed;inset:0;background:linear-gradient(160deg,#075E46,#053d2c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;z-index:999999;font-family:inherit';
+ d.innerHTML='<div style="font-size:44px">🤲</div><div style="font-size:19px;font-weight:800;margin-top:10px">App band kar di gayi hai</div><div style="font-size:13.5px;opacity:.85;margin-top:6px;line-height:1.7">Dobara kholne ke liye home screen par app ka icon dabayein.<br>Allah Hafiz!</div><button onclick="try{sessionStorage.removeItem(\'__exited\')}catch(e){};location.reload()" style="margin-top:18px;background:#D6B34A;color:#3a2a00;border:none;border-radius:12px;padding:12px 22px;font-size:14.5px;font-weight:800">Dobara kholein</button>';
+ document.body.appendChild(d);
+}
+try{if(sessionStorage.getItem('__exited')==='1'){window.__allowExit=true;document.addEventListener('DOMContentLoaded',showGoodbye);if(document.readyState!=='loading')showGoodbye()}}catch(e){}
+function exitApp(){
+ if(window.AndroidBridge&&AndroidBridge.exitApp){AndroidBridge.exitApp();return}
+ __allowExit=true;try{sessionStorage.setItem('__exited','1')}catch(e){}var _b=document.getElementById('exit-yes');if(_b){_b.textContent='Band ho rahi hai…';_b.style.opacity='.7';_b.disabled=true}setTimeout(function(){showGoodbye();try{window.close()}catch(e){}try{history.go(-99)}catch(e){}},250)}
+function __handleBack(){
+ const m=document.getElementById('modal');
+ if(m&&m.classList.contains('on')){closeSheet();return}
+ if(typeof view!=='undefined'&&view!=='home'){go('home');return}
+ showExitCard();
+}
+try{
+ history.pushState({guard:1},'');
+ setTimeout(function(){try{history.pushState({guard:1},'')}catch(e){}},400);
+ setInterval(function(){if(window.__allowExit)return;try{if(!history.state||!history.state.guard)history.pushState({guard:1},'')}catch(e){}},1500);
+ window.addEventListener('popstate',function(){
+  if(__allowExit){showGoodbye();return}
+  history.pushState({guard:1},'');
+  __handleBack();
+ });
+}catch(e){}
+</script>
+<!-- Install prompt: web app khulte hi "App Install Karein" button -->
+<script>
+(function(){
+  if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone) return;
+  var deferred = null;
+  var btn = document.createElement('button');
+  btn.textContent = '📲 App Install Karein — Home Screen par lagayein';
+  btn.style.cssText = 'position:fixed;left:12px;right:12px;bottom:96px;z-index:99999;padding:14px 16px;border:none;border-radius:14px;background:#C9A227;color:#1a1200;font-size:16px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer;display:none;font-family:inherit';
+  document.body.appendChild(btn);
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred = e; window.__deferredInstall=e; btn.style.display = 'block';
+  });
+  btn.addEventListener('click', function(){
+    if (deferred) { deferred.prompt(); deferred.userChoice.then(function(){ btn.style.display='none'; deferred=null; }); }
+  });
+  window.addEventListener('appinstalled', function(){ btn.style.display='none'; });
+  // iPhone (Safari) ke liye hidayat
+  var ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod/.test(ua) && !window.navigator.standalone) {
+    btn.textContent = '📲 Home Screen par lagayein: neeche Share (⬆) dabayein → "Add to Home Screen"';
+    btn.style.display = 'block';
+    btn.addEventListener('click', function(){ btn.style.display='none'; });
+  }
+})();
+</script>
+<script>
+/* Web update banner: nayi version aane par "Update karein" option dikhayein */
+(function(){
+  if(!('serviceWorker' in navigator))return;
+  function banner(){
+    if(document.getElementById('webupd'))return;
+    var d=document.createElement('div');d.id='webupd';
+    d.style.cssText='position:fixed;left:12px;right:12px;bottom:76px;z-index:99999;background:#0a2547;color:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);font-family:inherit';
+    d.innerHTML='<div style="flex:1;font-size:14px">⬆ Nayi update aa gayi hai</div><button id="webupd-go" style="background:#f5b921;color:#0a2547;border:0;border-radius:10px;padding:9px 14px;font-weight:700">Update karein</button><button id="webupd-x" style="background:transparent;color:#fff;border:0;font-size:18px">✕</button>';
+    document.body.appendChild(d);
+    document.getElementById('webupd-go').onclick=function(){location.reload()};
+    document.getElementById('webupd-x').onclick=function(){d.remove()};
+  }
+  navigator.serviceWorker.getRegistration().then(function(reg){
+    if(!reg)return;
+    reg.update().catch(function(){});
+    setInterval(function(){reg.update().catch(function(){})},1800000);
+    reg.addEventListener('updatefound',function(){
+      var nw=reg.installing;if(!nw)return;
+      nw.addEventListener('statechange',function(){
+        if(nw.state==='installed'&&navigator.serviceWorker.controller)banner();
+      });
+    });
+  }).catch(function(){});
+})();
+
+</body></html>
